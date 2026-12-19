@@ -1,0 +1,1332 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raven Brooks Wiki — Энциклопедия «Привет, сосед: Добро пожаловать в Рэйвен Брукс»</title>
+<meta name="description" content="Фанатская вики-энциклопедия по мультсериалу Привет, сосед: Добро пожаловать в Рэйвен Брукс. Персонажи, локации, разбор серий, лор и теории.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+:root{--bg:#101116;--panel:#15171d;--card:#1d2029;--border:#30323c;--red:#a9363e;--red2:#c34b52;--text:#f3f3f5;--muted:#9699a5}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:'Inter',Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--red2);outline-offset:2px}
+.layout{display:flex;min-height:100vh}
+.sidebar{width:245px;background:var(--panel);border-right:1px solid var(--border);padding:27px 17px;flex-shrink:0;position:sticky;top:0;height:100vh}
+.logo{font-size:19px;font-weight:800;letter-spacing:1px;padding:5px 10px}
+.logo span{color:var(--red2)}
+.logo-sub{font-size:9px;color:var(--muted);letter-spacing:2px;padding:5px 10px 28px}
+.menu a{display:block;padding:12px 13px;border-radius:7px;color:#b9bbc4;font-size:13px;margin-bottom:4px;border-left:3px solid transparent;transition:.2s}
+.menu a:hover,.menu a.active{background:#302126;color:#fff}
+.menu a.active{border-left-color:var(--red2)}
+.side-note{margin-top:30px;padding:13px;background:#202229;border-radius:9px;color:var(--muted);font-size:11px;line-height:1.7}
+.main{flex:1;min-width:0}
+.topbar{height:72px;background:var(--panel);border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;padding:0 5%;gap:15px}
+.crumb{color:var(--muted);font-size:12px}
+.top-actions{display:flex;gap:10px}
+.search{width:230px;padding:11px 14px;border:1px solid var(--border);background:#20232c;border-radius:7px;font-size:12px}
+.lang{background:#302126;border:1px solid #653239;padding:10px 13px;border-radius:7px;cursor:pointer}
+.content{max-width:1200px;margin:auto;padding:35px 5%}
+.hero{position:relative;overflow:hidden;min-height:320px;border:1px solid #39313a;border-radius:13px;background:radial-gradient(ellipse at 85% 20%,#78323b66,transparent 45%),linear-gradient(115deg,#29202a,#171921 65%,#281a20);display:flex;align-items:center;padding:45px}
+.hero::after{content:"R";position:absolute;right:6%;top:-70px;font-size:400px;font-weight:800;color:#ffffff08;pointer-events:none}
+.hero-in{position:relative;z-index:1;max-width:620px}
+.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.1;letter-spacing:-2px;margin-bottom:16px}
+.hero p{color:#b5b4bf;font-size:14px;line-height:1.8;margin-bottom:22px}
+.btn{display:inline-block;background:var(--red);padding:12px 20px;border-radius:7px;font-size:12px;font-weight:700;border:0;cursor:pointer}
+.btn:hover{background:var(--red2)}
+.btn.ghost{background:#302126;border:1px solid #653239}
+.count{display:flex;gap:10px;margin-top:22px}
+.count div{background:#0006;border:1px solid #ffffff18;border-radius:9px;padding:10px 14px;text-align:center;min-width:64px}
+.count b{display:block;font-size:22px}
+.count small{font-size:10px;color:var(--muted)}
+.home-seo{margin-top:42px;max-width:900px;color:#c5c6ce}.home-seo h2{font-size:20px;margin-bottom:12px}.home-seo p{font-size:13px;line-height:1.9;margin:0 0 12px}.section{margin-top:40px}
+.section h2{font-size:20px;margin-bottom:6px}
+.sub{font-size:12px;color:var(--muted);margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.card-link{color:inherit;text-decoration:none;display:block;min-width:0}.card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:18px;cursor:pointer;transition:.2s;text-align:left;display:block;width:100%}
+.card:hover{transform:translateY(-3px);border-color:#854047}
+.card .ico{font-size:34px;margin-bottom:12px}
+.card h3{font-size:14px;margin-bottom:6px}
+.card p{font-size:11px;color:var(--muted);line-height:1.7}
+.tag{display:inline-block;font-size:10px;color:#ce6a71;margin-bottom:8px}
+.article{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:30px;max-width:760px}
+.article h1{font-size:28px;margin:6px 0 16px;letter-spacing:-1px}
+.article p{font-size:14px;line-height:1.85;color:#d0d0d8;white-space:pre-wrap}
+.back{background:none;border:0;color:var(--muted);cursor:pointer;font-size:12px;margin-bottom:14px}
+.back:hover{color:#fff}
+.form{display:grid;gap:14px;max-width:640px}
+.form label{font-size:12px;color:var(--muted);display:grid;gap:6px}
+.form input,.form select,.form textarea{background:#20232c;border:1px solid var(--border);border-radius:7px;padding:11px 13px;font-size:13px}
+.form textarea{min-height:170px;resize:vertical}
+.msg{padding:12px 14px;border-radius:8px;background:#1f2a22;border:1px solid #3c5a43;font-size:12px;margin-bottom:16px}
+.msg.warn{background:#2a2420;border-color:#6a5238}
+.row{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.empty{color:var(--muted);padding:25px 0;font-size:13px}
+footer{padding:25px 5%;border-top:1px solid var(--border);color:#777b86;font-size:11px;margin-top:50px}
+.strip{display:flex;justify-content:center;align-items:center;padding:16px;background:linear-gradient(90deg,#1a1216,#3a1a22 50%,#1a1216);border-bottom:1px solid #653239}
+.wm{text-align:center;line-height:1}
+.wm b{display:block;font-size:30px;font-weight:800;letter-spacing:6px;text-shadow:0 2px 0 #a9363e}
+.wm b+b{color:#f2d27a;font-size:34px;letter-spacing:4px}
+.wm small{display:block;margin-top:7px;font-size:11px;color:#d9a0a5;letter-spacing:3px}
+.logoimg{display:none;max-height:70px;max-width:100%}
+.strip.hasimg .logoimg{display:block}.strip.hasimg .wm{display:none}
+.av{display:inline-grid;place-items:center;border-radius:50%;flex-shrink:0;border:2px solid #ffffff2a;box-shadow:0 4px 12px #0006}
+.card .av{margin-bottom:12px}
+.ttl{display:flex;align-items:center;gap:16px;margin:8px 0 16px}
+.tabs{display:flex;gap:8px;margin:16px 0 22px;flex-wrap:wrap}
+.tabs button{background:var(--card);border:1px solid var(--border);padding:10px 18px;border-radius:8px;cursor:pointer;font-size:13px}
+.tabs button.on{background:#302126;border-color:var(--red2)}
+.ep{display:flex;gap:14px;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:16px;margin-bottom:10px}
+.ep .n{font-size:22px;font-weight:800;color:var(--red2);min-width:30px}
+.ep h3{font-size:14px;margin-bottom:4px}.ep small{color:var(--muted);font-size:11px}
+.ep p{font-size:12px;color:#c2c3cc;line-height:1.7;margin-top:6px}
+.av,.portrait,.banner{position:relative;overflow:hidden}
+.av img,.portrait img,.banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.banner{height:210px;border-radius:12px;margin-bottom:18px;display:grid;place-items:center;font-size:76px;background:radial-gradient(circle at 50% 30%,#79404a,transparent 70%),#241b22;border:1px solid var(--border)}
+.portrait{width:120px;height:120px;border-radius:16px;display:grid;place-items:center;font-size:56px;border:2px solid #ffffff2a;flex-shrink:0;background:#3a2c33}
+.wikiwrap{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:20px;align-items:start}
+.infobox{background:var(--card);border:1px solid var(--border);border-radius:10px;overflow:hidden;font-size:12px}
+.infobox h4{background:#302126;padding:10px 14px;font-size:13px}
+.infobox dl{padding:4px 14px 12px}.infobox dt{color:var(--muted);font-size:10px;margin-top:9px}.infobox dd{margin-top:2px;line-height:1.5}
+.fact{background:linear-gradient(120deg,#2a1d22,#1d2029);border:1px solid #653239;border-radius:12px;padding:20px;margin-top:28px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.fact p{font-size:14px;line-height:1.7;max-width:640px;margin-top:6px}
+.opt{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--border);border-radius:8px;padding:12px 14px;margin-top:8px;cursor:pointer}
+.opt.good{border-color:#3c8a55;background:#1f2a22}.opt.bad{border-color:#a9363e;background:#2a1d20}
+.code{width:100%;min-height:90px;background:#20232c;border:1px solid var(--border);border-radius:7px;padding:10px;font-size:11px;font-family:monospace}
+.chip{display:inline-block;background:#302126;border:1px solid #653239;border-radius:20px;padding:3px 10px;font-size:11px}
+ul.ev{margin:10px 0 0 18px;line-height:1.9;font-size:13px;color:#d0d0d8}
+button.ep{width:100%;text-align:left;cursor:pointer}button.ep:hover{border-color:#854047}
+.navep{display:flex;justify-content:space-between;gap:10px;margin-top:20px;flex-wrap:wrap}
+.pimg{max-width:240px;border-radius:8px;margin:8px 0;display:block}
+@media(max-width:800px){.wikiwrap{grid-template-columns:1fr}}
+@media(max-width:950px){.grid{grid-template-columns:repeat(2,1fr)}.sidebar{width:190px}}
+@media(max-width:650px){.layout{flex-direction:column}.sidebar{width:100%;height:auto;position:static;padding:14px;display:block}.logo-sub,.side-note{display:none}.menu{display:flex;gap:6px;overflow-x:auto}.menu a{white-space:nowrap;margin:0}.topbar{height:auto;padding:14px;flex-wrap:wrap}.search{width:100%}.top-actions{width:100%}.hero{padding:28px 20px}.hero::after{font-size:240px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* ===== АНИМАЦИЯ ПЕРЕХОДОВ ===== */
+@keyframes pageIn{from{opacity:0;transform:translateY(22px) scale(.985)}to{opacity:1;transform:none}}
+@keyframes itemIn{from{opacity:0;transform:translateY(16px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes crumbIn{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:none}}
+#view.enter{animation:pageIn .5s cubic-bezier(.2,.8,.2,1) backwards}
+#view.enter .card,#view.enter .ep,#view.enter .infobox,#view.enter .banner,#view.enter .fact,#view.enter .article,#view.enter .tabs button{animation:itemIn .55s cubic-bezier(.2,.8,.2,1) backwards}
+#view.enter h2{animation:crumbIn .5s cubic-bezier(.2,.8,.2,1) backwards}
+.crumb{animation:crumbIn .4s ease backwards}
+.menu a{transition:background .25s,transform .25s,border-color .25s}.menu a:active{transform:scale(.97)}
+@media (prefers-reduced-motion:reduce){#view.enter,#view.enter *{animation:none!important}}
+/* ===== ЖИДКОЕ СТЕКЛО: только телефоны и сенсорные экраны ===== */
+@media (max-width:650px),(hover:none) and (pointer:coarse){
+ body{background:#0c0d12}
+ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none;
+  background:radial-gradient(circle at 20% 25%,#a9363e99,transparent 38%),radial-gradient(circle at 80% 15%,#4f7ba888,transparent 36%),radial-gradient(circle at 70% 80%,#c9703a77,transparent 40%),radial-gradient(circle at 15% 85%,#7a5fa866,transparent 36%);
+  filter:blur(28px);animation:orb 22s ease-in-out infinite alternate}
+ @keyframes orb{to{transform:translate3d(6%,4%,0) rotate(12deg) scale(1.1)}}
+ .sidebar,.topbar{background:#ffffff0e;-webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);border-color:#ffffff24}
+ .card,.article,.infobox,.ep,.fact,.opt,.msg,.tabs button,.search,.lang,.side-note,.form input,.form select,.form textarea,.code,.count div{
+  background:linear-gradient(135deg,#ffffff22,#ffffff08);border:1px solid #ffffff30;
+  box-shadow:inset 0 1px 0 #ffffff55,inset 0 -1px 0 #ffffff14,0 8px 26px #00000050;
+  -webkit-backdrop-filter:blur(14px) saturate(170%);backdrop-filter:blur(14px) saturate(170%)}
+ .infobox h4{background:#ffffff14}
+ .hero{border-color:#ffffff30;box-shadow:inset 0 1px 0 #ffffff55,0 12px 40px #00000066}
+ .btn{background:linear-gradient(180deg,#c34b52dd,#a9363edd);box-shadow:inset 0 1px 0 #ffffff66,0 6px 18px #a9363e55;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+ .btn.ghost,.tabs button.on,.menu a.active,.menu a:hover{background:linear-gradient(135deg,#ffffff2e,#c34b5233);border-color:#ffffff40}
+ .opt.good{background:linear-gradient(135deg,#3c8a5555,#ffffff10)}.opt.bad{background:linear-gradient(135deg,#a9363e66,#ffffff10)}
+ .banner,.portrait,.av{box-shadow:inset 0 1px 0 #ffffff66,0 8px 24px #00000066}
+}
+@media (max-width:650px){.sidebar{position:sticky;top:0;z-index:30;border-radius:0 0 18px 18px}}
+@media (prefers-reduced-motion:reduce){body::before{animation:none!important}}
+
+.strip{position:relative}
+.visits{position:fixed;right:14px;top:12px;font-size:12px;font-weight:700;background:#000a;border:0;border-left:3px solid #c34b52;border-right:3px solid #c34b52;border-radius:12px;padding:5px 12px;z-index:60;box-shadow:0 0 14px #a9363e66}
+.cmts{margin-top:40px;max-width:760px}
+.cmts h3{font-size:18px;margin-bottom:14px}
+.cm{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.cm small{color:var(--muted);font-size:11px}
+.cm p{margin-top:6px;font-size:13px;line-height:1.7;white-space:pre-wrap;color:#d0d0d8;overflow-wrap:anywhere}
+.cmform{margin-top:18px;display:grid;gap:10px}
+.cmform input,.cmform textarea{background:#20232c;border:1px solid var(--border);border-radius:7px;padding:11px 13px;font-size:13px}
+.cmform textarea{min-height:100px;resize:vertical}
+@media (max-width:650px),(hover:none) and (pointer:coarse){
+ .cm,.cmform input,.cmform textarea{background:linear-gradient(135deg,#ffffff22,#ffffff08);border-color:#ffffff30;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+ .visits{background:#ffffff1a;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+}
+@media (max-width:420px){.visits{right:8px;font-size:11px;padding:4px 9px}}
+.cbox{position:relative;border-left:3px solid #a9363e;border-right:3px solid #a9363e;border-radius:10px;box-shadow:0 0 18px #a9363e40;background:#20232c}
+.cbox textarea{display:block;width:100%;min-height:96px;background:transparent;border:0;outline:none;resize:vertical;padding:12px 60px 14px 14px;font-size:13px;line-height:1.6}
+.send{position:absolute;right:10px;bottom:10px;width:38px;height:38px;border-radius:50%;border:0;background:#a9363e;color:#fff;cursor:pointer;font-size:16px;box-shadow:0 4px 12px #a9363e66}
+.send:hover{background:#c34b52}.send:disabled{opacity:.5;cursor:wait}
+.nimg{max-width:100%;max-height:420px;border-radius:10px;margin-top:12px;display:block}
+
+.mod-author{color:#ffd700;font-weight:800;text-shadow:0 0 7px #ffd70088}
+.authbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px}
+.btn.danger{background:#8f2932}.rejectbox{display:grid;gap:8px;margin-top:10px}
+.problem-link{display:inline-block;margin-top:12px;color:#c77a80;text-decoration:underline;cursor:pointer;font-size:12px}
+</style>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+  <div class="logo">RAVEN <span>BROOKS</span></div>
+  <div class="logo-sub">COMMUNITY ENCYCLOPEDIA</div>
+  <nav class="menu" id="menu"></nav>
+  <div class="side-note" id="sideNote"></div>
+</aside>
+<div class="main">
+  <div class="strip"><img class="logoimg" src="logo.png" alt="Hello Neighbor" onload="this.parentNode.classList.add('hasimg')" onerror="this.remove()">
+    <div class="visits" id="visits" style="display:none"></div>
+    <div class="wm"><b>HELLO</b><b>NEIGHBOR</b><small>WELCOME TO RAVEN BROOKS</small></div></div>
+  <header class="topbar">
+    <div class="crumb" id="crumb"></div>
+    <div class="top-actions"><div class="authbar" id="authbar"></div>
+      <input class="search" id="search" type="search" autocomplete="off">
+      <button class="lang" id="lang" aria-label="Language">RU</button>
+    </div>
+  </header>
+  <main class="content" id="view"></main>
+  <footer id="footer"></footer>
+</div>
+</div>
+
+<script>
+/* ================= НАСТРОЙКИ ================= */
+const FINALE = new Date('2026-12-12T00:00:00'); // дата последней серии
+const MOD_PASS = 'Raven-Mod-2026';
+/* ===== СЕРВЕР (Firebase). Пока поля пустые, сайт работает без сервера ===== */
+const FB={apiKey:'AIzaSyBNx5TtkYU2AFuKRHIZhcNjtwk1D9sTDv4',projectId:'raven-brooks-wiki',modEmail:'1dimaprofisional@gmail.com'};
+let rbAuth=null,rbUser=null;
+try{
+ if(firebase.apps.length===0)firebase.initializeApp({apiKey:FB.apiKey,authDomain:FB.projectId+'.firebaseapp.com',projectId:FB.projectId});
+ rbAuth=firebase.auth();
+ rbAuth.setPersistence(firebase.auth.Auth.Persistence.LOCAL).catch(console.error);
+ rbAuth.onAuthStateChanged(async user=>{
+  rbUser=user||null;
+  fbToken=user?await user.getIdToken():''; 
+  isMod=!!(user&&user.email&&user.email.toLowerCase()===FB.modEmail.toLowerCase());
+  renderAuthBar();loadNotifications();
+  if(fbOn()){refreshPub();if(route.v==='mod')render()}
+ });
+}catch(e){console.warn('Firebase Auth init:',e)}
+function renderAuthBar(){
+ const box=document.getElementById('authbar');if(!box)return;box.replaceChildren();
+ if(rbUser){box.append(h('span',{},rbUser.displayName||rbUser.email||'Пользователь'),h('button',{class:'btn ghost',onclick:async()=>{await rbAuth.signOut()}},'Выйти'))}
+else box.append(h('button',{class:'btn ghost',onclick:async()=>{try{await rbAuth.signInWithPopup(new firebase.auth.GoogleAuthProvider())}catch(e){if(e.code==='auth/popup-blocked'||e.code==='auth/operation-not-supported-in-this-environment'||/Telegram|FBAN|FBAV|Instagram|TikTok/i.test(navigator.userAgent)){alert('Откройте сайт в обычном браузере (Safari или Chrome), чтобы войти через Google.')}else if(e.code!=='auth/popup-closed-by-user'){alert(errMsg(e))}}}},'Войти через Google'));}
+const userFields=()=>({uid:rbUser?rbUser.uid:'',displayName:rbUser?(rbUser.displayName||rbUser.email||'Пользователь'):'Гость'});
+
+let SERVER_PUB=[],fbToken='';                    // пароль модератора (см. примечание: это не настоящая защита)
+
+const OVERRIDES={"c_maritza":{"t":{"ru":"Марица Эспозито"},"x":{"ru":"Маритза Эспозито — участница Клуба изобретателей, сестра Энцо. Её родителей зовут Мигель и миссис Эспозито. Озвучивает Маритзу Луси Кристиан.\n\n## Сезон 1\nМаритза резко и язвительно комментирует происходящее.  По её мнению, Питерсон устроил ловушки. Маритза ворчит, что Энцо постоянно перебивает рассказ.\n\nВ четвёртой серии она называет план слежки «скучным» и уходит. В шестой Маритза идёт в дом Петерсона вместе со всеми, находит бейсбольную биту, но в одной из комнат попадает в капкан и получает травму. Тринити и Ники находят её и ведут дальше.\n\n## Сезон 2\nВо «Coin Flip» Маритза рассказывает, что её родителей наказал офицер Корнвелл за то, что они кормили белок, а у неё в сумке нашли золотую монету. Она первой спрашивает вслух, почему беды случаются со всеми, кроме Ники. Позже, по более ранним данным, Гость утаскивает её в туннели под школой."}},"c_trinity":{"t":{"ru":"Тринити Бейлс"},"x":{"ru":"Тринити Бейлс — главная героиня сериала. Она единственный ребёнок в семье Бейлс, которая переезжает в Рейвен Брукс и селится в доме напротив Теодора Петерсона. У Тринити диабет, и это не раз влияет на сюжет: мама следит за сладким, а во 2 сезоне у героини случается приступ. Озвучивает Тринити Кимберли Вудс.\n\n Сезон 1\nВ первой серии Тринити замечает, как мальчик выбирается с крыши дома соседа. В школе она вступает в Клуб изобретателей и знакомится с Энцо, Маритзой, Иваном и Ники, тем самым мальчиком. Ночью Тринити вместе с Ники пробирается в дом соседа и чудом убегает.\n\nВо второй серии её мучают кошмары: Петерсон является то мясником, то клоуном, а в подвале она видит могилу со своим именем. Тринити почти бросает слежку, тем более что директор Абанате советует её родителям держать Ники подальше. Но утром она всё же идёт за Петерсоном в хозяйственный магазин, где он покупает капкан, и видит в окне неподвижного мужчину и золотую монету, упавшую из его руки. Теперь друзья наконец верят Ники.\n\nВ третьей серии, в воспоминании самой Тринити, родители становятся строже, а она на зелёном велосипеде едет за Петерсоном на кладбище. Там она видит свежую могилу с надгробием, на котором ворона и знак золотой монеты, и бросает камень в Петерсона, когда тот замахивается лопатой на офицера Корнвелла. Ей приходится убегать в лес.\n\nВ четвёртой серии вся компания собирается у неё в комнате. Родители не разрешают общаться с Ники, и он выдаёт себя за «Барри». Тринити замечает в бинокль красный ключ, но Ники, не дожидаясь плана, лезет за ним один и попадает в плен.\n\nВ пятой серии она вызывает полицию, но видит, как офицер выходит из дома Петерсона с мешком монет. Через несколько недель Петерсон приходит к Бейлсам с печеньем, а Тринити спрашивает, зачем он снимал её семью. Пока он отвлечён, Энцо находит в его доме красный ключ и узнаёт, что Ники жив.\n\nВ шестой серии Тринити с друзьями проникает в дом, находит Ники и вместе с ним уносит ноги на мини-американских горках. Петерсона арестовывают. Но ночью Тринити находит на кровати записку: потеряешь монету — потеряешь жизнь. Она берёт монету, а за её спиной появляется существо, похожее на ворону. Так она понимает, что Петерсон был не главным.\n\nСезон 2\nТринити продолжает расследование. В первой серии она с Ники и Делроем гонится по лесу за Воронолицым, на ребят нападают вороны, а в классе клуба у неё случается диабетический приступ. Во второй серии она приходит в себя в школьном медпункте, показывает монету директору Абанате и вместе с друзьями у парка «Золотое яблоко» гадает, кто скрывается под маской: Абанате, Муртаф, Корнвелл или Отто. Вечером дом Бейлсов горит. В «Dark Echoes» она возвращается в дом Петерсона вместе с Ники. В пятой серии она спрашивает Петерсона про книгу, и он пытается её вырвать. В шестой Тринити подозревает в клубе предателя, а в финале сезона Ники пропадает, и ей приходится решать, можно ли довериться дьяволу.\n\nСезон 3\nВместе с Финчем и Иваном Тринити расследует происходящее в парке «Золотое яблоко».\nНа момент 4 серии, она вместе со всем составом клуба изобретателей находятся в катакомбах, вместе с Питерсоном уже в костюме главного \"Защитника Леса\" или же Валерии Абонанте."}},"c_nicky":{"t":{"ru":"Ники Рот"},"x":{"ru":"Ники Рот — мальчик, первым заподозривший Петерсона. Он живёт в доме 909 по Френдли-корт, рядом с домом соседа, а его родителей зовут Джей и Луэнн Рот. Озвучивает Ники Кирэн Уолтон.\n\n## Сезон 1\nВ первой серии Тринити видит, как Ники выбирается с крыши дома Петерсона. Он рассказывает ей о странностях соседа, но остальные члены клуба отмахиваются. Во второй серии Ники в наказание пишет на доске «Мистер Петерсон не убийца», а когда Тринити приносит доказательства, зачёркивает слово «не».\n\nВ «The Pieces» его воспоминание уводит в подвал под школой: Ники идёт за Петерсоном по лестнице, видит механизмы и кота Имбира, а потом Делрой хватает его за спину и бежит докладывать директору. В тот же миг кабинет директора взрывается. В четвёртой серии Ники лезет в дом Петерсона за красным ключом, но попадается.\n\nВ пятой серии он в плену: Энцо слышит его плач и бесконечные извинения. В шестой Ники появляется в странной маске, глаза у него теперь карие, а после недель заточения он дезориентирован. Он выводит друзей через туннель.После побега кажется, что всё хорошо.\n\n## Сезон 2\nВо 2 сезоне Ники плохо спит, ссорится с Делроем из-за взрыва в школе и хочет бросить расследование. Во «Coin Flip» его поведение резко меняется: он злится, когда Маритза удивляется, почему беды обходят только его. Финч дразнит его, а родители уводят его из комнаты. В финале сезона Ники пропадает."}},"c_enzo":{"t":{"ru":"Энцо Эспозито"},"x":{"ru":"Энцо Эспозито — участник Клуба изобретателей, брат Маритзы. В титрах значится также как Ниндзя-кид. Озвучивает его Гизель Фернандес.\n\n## Сезон 1\nВ четвёртой серии Энцо хочет, чтобы в плане участвовали все. Он пробует безсахарные кексы Тринити и, пытаясь ей понравиться, говорит, что они вкусные. В «The Pieces» его воспоминание уводит в дом Отто Киндера: Энцо пробирается мимо статуй животных, видит Отто с живой лисой в руках и роняет шкаф. Отто берёт биту, в доме летают вороны, а потом появляется Петерсон и оглушает Отто.\n\nПятая серия называется «No More Nicky», и Энцо в ней доказывает, что он смелый: пока Бейлсы пьют кофе с Петерсоном, он пробирается в его дом, слышит плач Ники и после долгих поисков находит красный ключ. Петерсон бросается за ним, но Энцо убегает к Тринити и сообщает, что Ники жив. В шестой серии Тринити приходит к дому с красным ключом, который украл Энцо.\n\n## Сезон 2\nВо «Coin Flip» Энцо нервничает у парка, вздрагивает при упоминании Отто и предполагает, что под маской Воронолицего может быть Корнвелл. После пожара у дома Бейлсов он замечает на земле золотую монету."}},"c_ivan":{"t":{"ru":"Иван Торре"},"x":{"ru":"Иван Торре — участник Клуба изобретателей, любитель техники. Озвучивает его Тодд Хаберкорн.\n\n## Сезон 1\nИван говорит в основном мало. В «The Pieces» он единственный, кто не рассказывает своё воспоминание. В четвёртой серии он отдаёт рацию Маритзе и уходит домой. В шестой Иван вместе с Энцо идёт в дом Петерсона: он попадает под ток, прикоснувшись к металлическим прутьям, но разбирается в механизме и открывает проход. Когда Петерсон приближается к шкафу, где прячутся Тринити и Ники, Иван кричит и отвлекает его. \n\n## Сезон 2\nВо «Coin Flip» Иван рассказывает, как мистер Муртаф вызвал его в класс опустить крышку пускового устройства для консервных банок. Директор Абанате открыла дверь, чтобы проверить дым, и получила травму. Муртаф счёл это ловушкой, и Иван чувствует, что вину хотят свалить на Ники. Подозревая в Воронолицем самого Муртафа, он делится этим с друзьями.\n\n## Сезон 3\nВместе с Финчем и Тринити Иван идёт расследовать парк «Золотое яблоко» и пытается починить сломанные аттракционы."}},"c_finch":{"t":{"ru":"Финч"},"x":{"ru":"Финч — школьник из Клуба изобретателей, который снимает всё подозрительное на камеру. Озвучивает его Реба Бур.\n\n## Сезон 2\nВпервые Финч заметно появляется во «Coin Flip». В школьном коридоре он говорит Тринити, что все её друзья куда-то пропали, и показывает на Ники, которого называет «Sick Nick». Когда Ники в ярости разбивает окно, Финч фотографирует это.\n\n## Сезон 3\nВо 3 сезоне Финч вместе с Иваном и Тринити расследует парк «Золотое яблоко» и пытается чинить сломанные аттракционы, которым, как показано, мешают мэр и офицер Корнвелл."}},"c_delroy":{"t":{"ru":"Делрой"},"x":{"ru":"Делрой — друг Тринити и Ники, не состоящий в Клубе изобретателей (на это указывает Маритза). Озвучивает его Седрик Л. Уильямс, который также играет Скелета-кида и юного мэра.\n\n## Сезон 1\nВ «The Pieces» Делрой касается спины Ники в подвале школы, убегает докладывать директору Абанате, а когда они приходят к кабинету, тот взрывается. В титрах первой и второй серий Делрой указан, хотя в самих сериях он не появляется и не говорит.\n\n## Сезон 2\nВ «Crowface, Shmoeface» Тринити зовёт Делроя к парку, чтобы он помог убедить Ники. Они с Ники сразу ссорятся из-за взрыва в школьном подвале, но потом вместе гонятся за Воронолицым по лесу, где на них нападают вороны. Во «Coin Flip» его тётя сообщает, что собака Делроя по кличке Dog сорвалась с цепи и была найдена мёртвой. Тело унёс Отто, и Делрой подозревает его. Позже, по ранее найденным данным, Воронолицые гонятся за Делроем по лесу и он падает в реку."}},"c_peterson":{"t":{"ru":"Теодор Петерсон"},"x":{"ru":"Теодор Петерсон — главный антагонист 1 сезона, жутковатый сосед из дома 910 по Френдли-корт. Озвучивает его Армен Тейлор.\n\n## Сезон 1\nПетерсон следит за детьми, фотографирует счастливые семьи, устанавливает ловушки и усиливает замки на двери подвала: к красному замку добавляются синий и жёлтый. Он покупает в хозяйственном магазине капкан, подбирает золотые монеты, оставленные рядом с пострадавшими, и оглушает Отто Киндера. Офицера Корнвелла он подкупает мешком монет. Позже его дом разрастается и принимает вид, знакомый по играм.\n\nВ шестой серии дети проникают в дом, и Петерсон их ловит, но в итоге его арестовывает полиция. Он бормочет «Где он?» и оглядывается на Тринити, когда его увозят.\n\n## Сезон 2\nНачало 2 сезона показывает флешбэк: юный Теодор с братом Франклином хочет вступить в Клуб изобретателей, но Абанате ему отказывает, а мэр предлагает пройти «вступительный экзамен» на заброшенной метеостанции. Франклин спасает брата от хулиганов, но падает в пропасть, когда из неё поднимается фиолетовый свет. Теодор остаётся один, а в тюремной камере вспоминает это и срывается. Во «Deal With The Devil» Тринити спрашивает Петерсона о книге, и он пытается её выхватить.\n\n## Сезон 3\nПо анонсам, в 3 сезоне Петерсон возвращается."}},"p_cemetery":{"t":{"ru":"Кладбище Рейвен Брукс"},"x":{"ru":"Raven Brooks Home of Eternal Rest — кладбище Рейвен Брукс.\n\n"}},"p_nicky":{"t":{"ru":"909 Friendly Court"},"x":{"ru":"909 Friendly Court — дом семьи Ники, соседний с домом Петерсона.\n\nСобытия:\n\nЗдесь живут Ники и его родители Джей и Луэнн Рот. Во «Coin Flip» друзья приходят сюда, Ники говорит с ними из окна, потом приходит в ярость и разбивает его. Родители уводят Ники из комнаты."}},"c_ravengod":{"t":{"ru":"\"Ангел спасения\""},"x":{"ru":"Гигантский вороний бог — персонаж, значащийся в списке героев сериала. Актёр в источниках не указан.\n\n Что известно:\nПо сообщениям фанатов, в анонсе финала 3 сезона показали гигантскую ворону, названную «Ангелом спасения». Финал выходит 12 декабря 2026 года, и больше достоверных деталей пока нет."}},"c_franklin":{"t":{"ru":"Франклин Петерсон"},"x":{"ru":"Франклин Петерсон — брат Теодора, смелый защитник. Озвучивает его Лэндон Макдональд.\n\n Появление\nФранклин появляется во флешбэке в начале 2 сезона («Crowface, Shmoeface»). Он и Теодор приходят в офис Клуба изобретателей на Хэллоуин, но Абанате отказывает Теодору. Мэр предлагает сдать «вступительный экзамен» на метеостанции. Теодор предупреждает, что место населяют призраки, но Франклин смело говорит, что они придут.\n\nНочью на станции хулиганы устраивают им засаду. Франклин дерётся с ними и велит брату бежать, потом спасает Теодора от удара битой. Когда он отступает, то спотыкается о Лесли и падает в пропасть. Из неё поднимаются фиолетовые огни, ударяет молния, хулиганы разбегаются, а из света появляется тень. Дальнейшая судьба Франклина в источниках неизвестна, предположительно он стал \"Ангелом спасения\""}},"c_kornwell":{"t":{"ru":"Лесли Корнуэлл"},"x":{"ru":"Лесли Корнуэлл— офицер полиции Рейвен Брукс. Озвучивает его Скотт Уайт.\n\n## Сезон 1\nВ пятой серии Корнвелл приезжает к дому 910 и выходит с мешком золотых монет, то есть Петерсон его подкупил. В шестой серии Корнвелл и другие офицеры задерживают Петерсона.\n\n## Сезон 2\nВо флешбэке юный Лесли («Астронавт-кид») среди хулиганов преследует братьев Петерсон. Во «Coin Flip» Корнвелл наказывает Мигеля и миссис Эспозито за то, что они кормят белок, а Тринити вспоминает, что он брал взятку. Друзья подозревают его в том, что он Воронолицый.\n\n## Сезон 3\nВместе с мэром Корнвелл мешает Финчу и Ивану чинить сломанные аттракционы, что указывает на его связь с культом."}},"c_bales_m":{"t":{"ru":"Мистер Бейлс"},"x":{"ru":"Мистер Бейлс (Дональд Бейлс) — отец Тринити. Озвучивает его Ларри Херрон.\n\n Сезон 1\nОн переезжает с семьёй в Рейвен Брукс. В сцене с радио он чинит приёмник, постукивая по нему, но эта сцена не вошла в оригинальную версию первой серии на YouTube. В четвёртой серии мистер Бейлс приносит детям поднос с кексами и разряжает ситуацию, уводя жену из комнаты Тринити. В шестой серии он вместе с женой видит, как Петерсон тащит Тринити к своему дому.\n\nСезон 2\nПосле приступа Тринити он предполагает, что виноват сахар. Позже его дом горит, и мистер Бейлс выходит из дыма, кашляя."}},"c_mayor":{"t":{"ru":"Мэр"},"x":{"ru":"Мэр Рейвен Брукс — персонаж, пришедший в сериал из игры Hello Neighbor 2. Озвучивает юного мэра Седрик Л. Уильямс.\n\n## Сериал\nВ «The Pieces» мэр мелькает эпизодически. Во флешбэке «Crowface, Shmoeface» юный мэр (на Хэллоуин в костюме скелета) — главарь хулиганов, который держит бейсбольную биту, предлагает Теодору пройти «вступительный экзамен» и пытается ударить его. Вместе с Лесли он хочет сбросить Теодора в пропасть, но из неё вырывается фиолетовый свет.\n\n## Связь с играми\nВ Hello Neighbor 2 мэр поворачивает загадочное колесо в спальне, открывая тайную комнату. В 3 сезоне он вместе с Корнвеллом мешает ремонту аттракционов, что намекает на связь с культом."}},"c_abanante":{"t":{"ru":"Директор Абанате"},"x":{"ru":"Директор Абанате — директор средней школы Рейвен Брукс. Озвучивает её Мэри Джейн Уэллс (в части серий Сара Секора).\n\n## Сезон 1\nВо второй серии директор приходит к Бейлсам и советует родителям Тринити держать дочь подальше от Ники и его странных теорий. Тринити со страху видит Петерсона даже в директоре. В «The Pieces» её кабинет взрывается.\n\n## Сезон 2\nВо флешбэке юная Абанате («Ведьма-кид») отказывает Теодору во вступлении в Клуб изобретателей. Во «Coin Flip» у неё рука в гипсе, она спрашивает Тринити, не дружит ли она с Ники, и уходит от вопроса о золотой монете. Тринити подозревает её в том, что она Воронолицый."}},"c_kinander":{"t":{"ru":"Отто Киндер"},"x":{"ru":"Отто Киндер (мистер Отто) — персонаж, пришедший в сериал из Hello Neighbor 2. Озвучивает его Стивен Т. Сигл.\n\n## Сезон 1\nВ «The Pieces» Энцо рассказывает, как проник в его дом. Он поднимает бейсбольную биту, но Петерсон оглушает его. Позже выясняется, что Отто не погиб, а лишь потерял сознание.\n\n"}},"c_quentin":{"t":{"ru":"Квентин"},"x":{"ru":"Квентин — взрослый персонаж из Hello Neighbor 2, ведущий собственное расследование тайн Рейвен Брукс. Озвучка актёра в источниках не указана.\n\n## Связь с игрой\nПервая серия сериала впервые вышла внутри Hello Neighbor 2 на телевизоре в офисе Квентина. По ранее найденным данным, он ездит на фургоне и считает, что Тринити слишком опасно участвовать в расследовании. Начиная с 3-й серии 2 сезона, Квентин появляется и в самом сериале."}},"ep_s1e1":{"t":{"ru":"New Neighbors"},"x":{"ru":"## Сюжет\nСемья Бейлс переезжает в загадочный городок Рейвен Брукс. Тринити, единственный ребёнок в семье, видит, как мальчик выбирается с крыши соседского дома. В школе она вступает в Клуб изобретателей и знакомится с Энцо, Маритзой, Иваном и Ники, тем самым мальчиком. Ники говорит, что с соседом, мистером Петерсоном, что-то не так, но остальные отмахиваются.\n\nПо дороге из школы Тринити решает заглянуть к Петерсону и видит на заднем дворе могилу. Родители считают, что это могила питомца. Ночью Тринити с Ники проникает в дом, и когда Петерсон почти ловит их, им удаётся сбежать. Тринити решает проследить за Петерсоном, как только он снова уйдёт из дома.\n\n"}},"c_bales_f":{"t":{"ru":"Миссис Бейлз"},"x":{"ru":"Миссис Бейлз(Джой Бейлз) — мама Тринити. Озвучивает её Ниса Уорд.\n\nСезон 1\nМиссис Бейлз строго следит за дочерью. После визита директора Абанате она запрещает Тринити общаться с Ники, называя его «Барри». В четвёртой серии она быстро догадывается, что «Барри», он же «Ларри», на самом деле Ники, и выгоняет его. В пятой серии она приглашает Петерсона в дом, они пьют кофе и едят печенье, и родители даже хотят сфотографироваться с ним. В шестой серии она видит, как Петерсон тащит Тринити.\n\nСезон 2\nПосле приступа дочери она предполагает, что кто-то мог её отравить, и хочет поговорить с семьёй Ники. После пожара в их доме миссис Бейлз подозревает в поджоге друзей Тринити."}},"c_crowface":{"t":{"ru":"Вороноликие"},"x":{"ru":"Вороноликие — таинственные фигуры с вороньей головой. В сериале таких фигур несколько. Озвучивает Вороноликих Тодд Хаберкорн.\n\nСезон 1\nВ финале Тринити находит записку на кровати и понимает, что Петерсон не действовал один: вскоре за её спиной появляется существо, похожее на ворону.\n\n Сезон 2\nВ «Crowface, Shmoeface»(Ворон, Шморон)  Вороноликие появляются у парка «Золотое яблоко» и уводит Тринити с Делроем в лес, где на них нападают вороны. В классе клуба на подоконнике появляется ворона с красными глазами. Во «Coin Flip» после пожара у дома Бейлсов Воронолицый наблюдает за детьми из-за дома. Друзья гадают, кто скрывается под маской: Абанате, Муртаф, Корнвелл или Отто.\n\nВ «Deal With The Devil» герои делают страшное открытие о Вороноликих. По ранее найденным данным, они связаны с золотыми монетами и «Культом вороньей удачи»."}},"c_guest":{"t":{"ru":"Гость"},"x":{"ru":"Гость — существо, похожее на ворону, пришедшее из игры Hello Neighbor 2. Озвучивает его Тодд Хаберкорн.\n\n## Появления\nВ финале 1 сезона существо, похожее на ворону, закрывает дверь в комнату Тринити. В «Dark Echoes» Гость гонится за Ники и Тринити по дому Петерсона. В Hello Neighbor 2 он, в частности, прыгает с дерева перед Квентином, как показали тизеры. В 3 сезоне есть серия «Be Our Guest»."}},"p_house":{"t":{"ru":"Дом Питерсона"},"x":{"ru":"Дом Питерсона — дом Теодора Петерсона, главное место действия 1 сезона.\n\n## Устройство\nЗа красной дверью подвала прячут Ники. Позже Петерсон усиливает её синим и жёлтым замками. На крыше есть окно, через которое Ники забирается внутрь. На заднем дворе Тринити видит могилу. В доме есть мишень с фотографиями, ловушки, капканы, ловушки для крыс, электрифицированные прутья, туннель к стиральной машине, комната с мёртвыми воронами и комната с мини-американскими горками.\n\n## События\nПосле пятой серии дом разрастается и приобретает вид «Акта 3» из игр. В шестой серии дети проникают внутрь и убегают на горках. Во «Coin Flip» дом разрушает гигантская монета в кошмаре Тринити. В «Dark Echoes» Тринити и Ники возвращаются сюда, и по дому за ними гонится Гость."}},"p_hardware":{"t":{"ru":"Хозяйственный магазин"},"x":{"ru":"Хозяйственный магазин — место из второй серии.\n\n## События\nТринити следит за Петерсоном и видит, как он покупает капкан."}},"p_forest":{"t":{"ru":"Лес Рейвен Брукс"},"x":{"ru":"Лес Рейвен Брукс — лес рядом с городом.\n\n## События\nВ «The Pieces» Тринити убегает сюда от Петерсона. В «Crowface, Shmoeface» Тринити и Делрой гонятся за Воронолицым, а потом на ребят нападают вороны."}},"t_where":{"t":{"ru":"Кого ищет Петерсон?"},"x":{"ru":"В финале 1 сезона арестованный Петерсон бормочет «Где он?». Фанаты предполагают, что речь о его сыне Аароне или же его брате Франклину который скорее всего мог как-то выжить."}}}
+const PUBLISHED=[]; /* сюда вставьте экспорт одобренных статей из панели модератора */
+
+/* ================= ТЕКСТЫ ================= */
+const I18N = {
+ ru:{home:'Главная',plot:'Сюжет',plotSub:'Выберите сезон: краткое содержание и список серий.',season:'Сезон',soon:'Скоро',spoil:'Внимание: спойлеры!',wiki:'Энциклопедия',submit:'Предложить статью',mod:'Модерация',
+  search:'Поиск по вики…',
+  hTitle:'Добро пожаловать в Рейвен Брукс',
+  hText:'Неофициальная вики-энциклопедия мультсериала «Привет, сосед: Добро пожаловать в Рейвен Брукс». Персонажи, места, серии и теории — от фанатов для фанатов.',
+  hBtn:'Открыть энциклопедию',days:'дней',hours:'часов',min:'минут',sec:'секунд',
+  finaleOn:'До финальной серии',finaleDone:'Последняя серия уже вышла',
+  cats:'Разделы',catsSub:'Выберите раздел или воспользуйтесь поиском.',
+  chars:'Персонажи',places:'Места',eps:'Серии',theo:'Теории',
+  charsD:'Жители городка и все, кто связан с тайной.',placesD:'Дома, улицы и секретные локации.',epsD:'Описания и разборы серий.',theoD:'Версии фанатов и скрытые детали.',
+  latest:'Новые статьи',noRes:'Ничего не найдено. Попробуйте другой запрос или предложите статью.',
+  back:'← Назад',
+  sTitle:'Предложить статью',sSub:'Статья появится на сайте только после проверки модератором.',
+  fTitle:'Название',fCat:'Раздел',fText:'Текст статьи',fSrc:'Источник (серия, тайм-код, ссылка)',fSend:'Отправить на проверку',
+  sent:'Спасибо! Статья отправлена и ждёт проверки модератора.',tooShort:'Заполните название и текст (минимум 40 символов).',
+  mTitle:'Панель модератора',mPass:'Пароль',mLogin:'Войти',mBad:'Неверный пароль.',
+  mEmpty:'Очередь пуста — новых заявок нет.',ok:'Одобрить',no:'Отклонить',del:'Удалить',mApproved:'Опубликованные',mPending:'Ждут проверки',
+  note:'Фан-проект. Не связан с авторами сериала.',
+  fNote:'Raven Brooks Wiki — неофициальный фан-проект. Все права на оригинальный контент принадлежат правообладателям.',
+  by:'Автор: сообщество'},
+ ua:{home:'Головна',plot:'Сюжет',plotSub:'Оберіть сезон: короткий зміст і список серій.',season:'Сезон',soon:'Скоро',spoil:'Увага: спойлери!',wiki:'Енциклопедія',submit:'Запропонувати статтю',mod:'Модерація',
+  search:'Пошук по вікі…',
+  hTitle:'Ласкаво просимо до Рейвен Брукс',
+  hText:'Неофіційна вікі-енциклопедія мультсеріалу «Привіт, сусіде: Ласкаво просимо до Рейвен Брукс». Персонажі, місця, серії та теорії — від фанатів для фанатів.',
+  hBtn:'Відкрити енциклопедію',days:'днів',hours:'годин',min:'хвилин',sec:'секунд',
+  finaleOn:'До фінальної серії',finaleDone:'Остання серія вже вийшла',
+  cats:'Розділи',catsSub:'Оберіть розділ або скористайтеся пошуком.',
+  chars:'Персонажі',places:'Місця',eps:'Серії',theo:'Теорії',
+  charsD:'Мешканці містечка та всі, хто пов’язаний із таємницею.',placesD:'Будинки, вулиці та секретні локації.',epsD:'Описи та розбори серій.',theoD:'Версії фанатів і приховані деталі.',
+  latest:'Нові статті',noRes:'Нічого не знайдено. Спробуйте інший запит або запропонуйте статтю.',
+  back:'← Назад',
+  sTitle:'Запропонувати статтю',sSub:'Стаття з’явиться на сайті лише після перевірки модератором.',
+  fTitle:'Назва',fCat:'Розділ',fText:'Текст статті',fSrc:'Джерело (серія, тайм-код, посилання)',fSend:'Надіслати на перевірку',
+  sent:'Дякуємо! Статтю надіслано, вона чекає на перевірку модератора.',tooShort:'Заповніть назву та текст (мінімум 40 символів).',
+  mTitle:'Панель модератора',mPass:'Пароль',mLogin:'Увійти',mBad:'Невірний пароль.',
+  mEmpty:'Черга порожня — нових заявок немає.',ok:'Схвалити',no:'Відхилити',del:'Видалити',mApproved:'Опубліковані',mPending:'Чекають перевірки',
+  note:'Фан-проєкт. Не пов’язаний з авторами серіалу.',
+  fNote:'Raven Brooks Wiki — неофіційний фан-проєкт. Усі права на оригінальний контент належать правовласникам.',
+  by:'Автор: спільнота'}
+};
+
+Object.assign(I18N.ru,{lore:'Лор',loreD:'Культы, предметы и связь с играми.',fun:'Факты и квиз',funSub:'Интересные факты о сериале и проверка знаний.',photo:'Фото (необязательно)',related:'Читайте также',random:'Случайная статья',fact:'Знаете ли вы?',nextFact:'Ещё факт',quizT:'Квиз',score:'Результат',again:'Пройти ещё раз',expT:'Опубликовать одобренные',expHint:'Скопируйте код и вставьте в index.html между скобками в const PUBLISHED=[ ]. Тогда статьи увидят все посетители.',impT:'Принять заявку по коду',impHint:'Вставьте код заявки, который прислал автор.',impBtn:'Добавить в очередь',copy:'Копировать',codeHint:'Сервера нет, поэтому отправьте этот код модератору (например, в Telegram).',badCode:'Код не подходит.',voice:'Озвучка',info:'Информация',aired:'Выход',epCount:'Серий',epNo:'Серия',created:'Создатели',studio:'Студия',theme:'Заставка',events:'Ключевые события',epsList:'Список серий',prev:'← Предыдущая',next:'Далее →',noDesc:'Описание появится позже.',theoryNote:'Фанатская теория, не канон.',photosT:'Где лежат фото',photosHint:'Положите картинки в папку img рядом с index.html. Имя файла равно коду статьи, формат jpg, png или webp.',catL:'Раздел',latest:'Читайте сегодня'});
+Object.assign(I18N.ua,{lore:'Лор',loreD:'Культи, предмети та зв’язок з іграми.',fun:'Факти та квіз',funSub:'Цікаві факти про серіал і перевірка знань.',photo:'Фото (необов’язково)',related:'Читайте також',random:'Випадкова стаття',fact:'Чи знаєте ви?',nextFact:'Ще факт',quizT:'Квіз',score:'Результат',again:'Пройти ще раз',expT:'Опублікувати схвалені',expHint:'Скопіюйте код і вставте в index.html між дужками в const PUBLISHED=[ ]. Тоді статті побачать усі відвідувачі.',impT:'Прийняти заявку за кодом',impHint:'Вставте код заявки, який надіслав автор.',impBtn:'Додати в чергу',copy:'Копіювати',codeHint:'Сервера немає, тому надішліть цей код модератору (наприклад, у Telegram).',badCode:'Код не підходить.',voice:'Озвучення',info:'Інформація',aired:'Вихід',epCount:'Серій',epNo:'Серія',created:'Автори',studio:'Студія',theme:'Заставка',events:'Ключові події',epsList:'Список серій',prev:'← Попередня',next:'Далі →',noDesc:'Опис з’явиться пізніше.',theoryNote:'Фанатська теорія, не канон.',photosT:'Де лежать фото',photosHint:'Покладіть зображення в папку img поруч з index.html. Назва файлу дорівнює коду статті, формат jpg, png або webp.',catL:'Розділ',latest:'Читайте сьогодні'});
+I18N.en={home:'Home',plot:'Story',plotSub:'Pick a season: summary and episode list.',season:'Season',soon:'Soon',spoil:'Spoilers ahead!',wiki:'Encyclopedia',submit:'Submit an article',mod:'Moderation',
+ search:'Search the wiki…',hTitle:'Welcome to Raven Brooks',hText:'An unofficial wiki for the animated series Hello Neighbor: Welcome to Raven Brooks. Characters, places, episodes and theories, by fans for fans.',hBtn:'Open the encyclopedia',
+ days:'days',hours:'hours',min:'minutes',sec:'seconds',finaleOn:'Until the finale',finaleDone:'The finale is out',cats:'Sections',catsSub:'Pick a section or use search.',
+ chars:'Characters',places:'Places',eps:'Episodes',theo:'Theories',charsD:'Townsfolk and everyone tied to the mystery.',placesD:'Houses, streets and secret locations.',epsD:'Episode summaries.',theoD:'Fan ideas and hidden details.',
+ noRes:'Nothing found. Try another query or submit an article.',back:'← Back',sTitle:'Submit an article',sSub:'It will appear on the site only after a moderator approves it.',
+ fTitle:'Title',fCat:'Section',fText:'Article text',fSrc:'Source (episode, timecode, link)',fSend:'Send for review',sent:'Thanks! Your article is waiting for a moderator.',tooShort:'Fill in the title and text (at least 40 characters).',
+ mTitle:'Moderator panel',mPass:'Password',mLogin:'Log in',mBad:'Wrong password.',mEmpty:'The queue is empty.',ok:'Approve',no:'Reject',del:'Delete',mApproved:'Published',mPending:'Awaiting review',
+ note:'Fan project. Not affiliated with the show’s creators.',fNote:'Raven Brooks Wiki is an unofficial fan project. All rights to the original content belong to their owners.',by:'Author: community',
+ lore:'Lore',loreD:'Cults, objects and ties to the games.',fun:'Facts & quiz',funSub:'Fun facts about the series and a knowledge check.',photo:'Photo (optional)',related:'See also',random:'Random article',fact:'Did you know?',nextFact:'Another fact',quizT:'Quiz',score:'Score',again:'Try again',
+ expT:'Publish approved articles',expHint:'Copy the code and paste it into index.html between the brackets of const PUBLISHED=[ ]. Then every visitor will see them.',impT:'Accept a submission by code',impHint:'Paste the submission code the author sent you.',impBtn:'Add to queue',copy:'Copy',codeHint:'There is no server, so send this code to the moderator (for example on Telegram).',badCode:'Invalid code.',
+ voice:'Voice',info:'Info',aired:'Aired',epCount:'Episodes',epNo:'Episode',created:'Created by',studio:'Studio',theme:'Opening theme',events:'Key events',epsList:'Episode list',prev:'← Previous',next:'Next →',noDesc:'Description coming later.',theoryNote:'Fan theory, not canon.',photosT:'Where photos go',photosHint:'Put images into an img folder next to index.html. The file name equals the article code; use jpg, png or webp.',catL:'Section',latest:'Read today'};
+Object.assign(I18N.ru,{edit:'Редактировать',editHint:'Правки сохраняются в вашем браузере. Чтобы их увидели все, экспортируйте их в панели модератора.',save:'Сохранить',reset:'Сбросить правки',dlPhoto:'Скачать фото как',ovT:'Опубликовать правки текста',ovHint:'Скопируйте код и вставьте в index.html между скобками в const OVERRIDES={ }. Фото положите в папку img (кнопка «Скачать фото» в редакторе).',logout:'Выйти'});
+Object.assign(I18N.ua,{edit:'Редагувати',editHint:'Правки зберігаються у вашому браузері. Щоб їх побачили всі, експортуйте їх у панелі модератора.',save:'Зберегти',reset:'Скинути правки',dlPhoto:'Завантажити фото як',ovT:'Опублікувати правки тексту',ovHint:'Скопіюйте код і вставте в index.html між дужками в const OVERRIDES={ }. Фото покладіть у папку img (кнопка «Завантажити фото» в редакторі).',logout:'Вийти'});
+Object.assign(I18N.en,{edit:'Edit',editHint:'Edits are saved in your browser. Export them in the moderator panel so everyone can see them.',save:'Save',reset:'Reset edits',dlPhoto:'Download photo as',ovT:'Publish text edits',ovHint:'Copy the code and paste it into index.html between the brackets of const OVERRIDES={ }. Put photos into the img folder (use the Download photo button in the editor).',logout:'Log out'});
+Object.assign(I18N.ru,{ruOnly:'',srvErr:'Не удалось связаться с сервером. Попробуйте позже.',srvPub:'Опубликовано на сервере'});
+Object.assign(I18N.ua,{srvErr:'Не вдалося зв’язатися із сервером. Спробуйте пізніше.',srvPub:'Опубліковано на сервері'});
+Object.assign(I18N.en,{srvErr:'Could not reach the server. Please try again later.',srvPub:'Published on the server'});
+Object.assign(I18N.ua,{ruOnly:'Повна версія статті поки що доступна тільки російською.'});
+Object.assign(I18N.en,{ruOnly:'The full article is currently available in Russian only.'});
+Object.assign(I18N.ru,{comments:'Комментарии',noCmt:'Пока нет комментариев. Будьте первым!',addCmt:'Добавить комментарий',yourName:'Ваше имя',yourCmt:'Ваш комментарий',anon:'Гость',cmtShort:'Напишите хотя бы пару слов.',cmtWait:'Подождите немного перед следующим комментарием.',cmtSent:'Спасибо! Комментарий появится после проверки модератором.',cmtPending:'Комментарии на проверке',cmtPub:'Опубликованные комментарии',visits:'Посетителей'});
+Object.assign(I18N.ua,{comments:'Коментарі',noCmt:'Поки немає коментарів. Будьте першим!',addCmt:'Додати коментар',yourName:'Ваше ім’я',yourCmt:'Ваш коментар',anon:'Гість',cmtShort:'Напишіть хоча б кілька слів.',cmtWait:'Зачекайте трохи перед наступним коментарем.',cmtSent:'Дякуємо! Коментар з’явиться після перевірки модератором.',cmtPending:'Коментарі на перевірці',cmtPub:'Опубліковані коментарі',visits:'Відвідувачів'});
+Object.assign(I18N.en,{comments:'Comments',noCmt:'No comments yet. Be the first!',addCmt:'Add a comment',yourName:'Your name',yourCmt:'Your comment',anon:'Guest',cmtShort:'Please write a few words.',cmtWait:'Please wait a moment before the next comment.',cmtSent:'Thanks! Your comment will appear after a moderator approves it.',cmtPending:'Comments awaiting review',cmtPub:'Published comments',visits:'Visitors'});
+Object.assign(I18N.ru,{news:'Новости',newsSub:'Последние новости о сериале и вики.',newsEmpty:'Новостей пока нет.',newsNew:'Новая новость',newsTitle:'Заголовок',newsText:'Текст новости',newsSrc:'Ссылка на источник (https://…)',newsPhoto:'Фото',newsPub:'Опубликовать',newsDel:'Удалить новость',newsFill:'Заполните заголовок и текст (не менее 10 символов).',newsBadUrl:'Ссылка должна начинаться с http:// или https://',newsDone:'Новость опубликована.',cmtBad:'В комментарии есть нецензурные слова. Пожалуйста, перепишите его.',cmtPosted:'Комментарий опубликован.',srvOff:'Сервер не настроен: впишите настройки Firebase в начале файла.',errPerm:'Нет доступа: проверьте правила Firestore и вход модератора.',errNet:'Нет связи с сервером. Проверьте интернет.',errAuth:'Сессия модератора истекла. Войдите в «Модерацию» заново.',loading:'Загрузка…',srcLink:'Источник',cmtWait:'Подождите 10 секунд перед следующим комментарием.'});
+Object.assign(I18N.ua,{news:'Новини',newsSub:'Останні новини про серіал і вікі.',newsEmpty:'Новин поки немає.',newsNew:'Нова новина',newsTitle:'Заголовок',newsText:'Текст новини',newsSrc:'Посилання на джерело (https://…)',newsPhoto:'Фото',newsPub:'Опублікувати',newsDel:'Видалити новину',newsFill:'Заповніть заголовок і текст (щонайменше 10 символів).',newsBadUrl:'Посилання має починатися з http:// або https://',newsDone:'Новину опубліковано.',cmtBad:'У коментарі є нецензурні слова. Будь ласка, перепишіть його.',cmtPosted:'Коментар опубліковано.',srvOff:'Сервер не налаштовано: впишіть налаштування Firebase на початку файлу.',errPerm:'Немає доступу: перевірте правила Firestore і вхід модератора.',errNet:'Немає зв’язку із сервером. Перевірте інтернет.',errAuth:'Сесія модератора закінчилась. Увійдіть у «Модерацію» знову.',loading:'Завантаження…',srcLink:'Джерело',cmtWait:'Зачекайте 10 секунд перед наступним коментарем.'});
+Object.assign(I18N.en,{news:'News',newsSub:'Latest news about the series and the wiki.',newsEmpty:'No news yet.',newsNew:'New post',newsTitle:'Title',newsText:'News text',newsSrc:'Source link (https://…)',newsPhoto:'Photo',newsPub:'Publish',newsDel:'Delete post',newsFill:'Fill in the title and text (at least 10 characters).',newsBadUrl:'The link must start with http:// or https://',newsDone:'Post published.',cmtBad:'Your comment contains profanity. Please rewrite it.',cmtPosted:'Comment posted.',srvOff:'Server not configured: put your Firebase settings at the top of the file.',errPerm:'Access denied: check the Firestore rules and the moderator login.',errNet:'Cannot reach the server. Check your connection.',errAuth:'Moderator session expired. Log in again via Moderation.',loading:'Loading…',srcLink:'Source',cmtWait:'Please wait 10 seconds before the next comment.'});
+const CATS=[{id:'chars',ico:'🧑'},{id:'places',ico:'🏚️'},{id:'eps',ico:'🎬'},{id:'lore',ico:'📜'},{id:'theo',ico:'🔍'}];
+
+/* Стартовые статьи-заготовки: замените на реальные факты */
+const SEED=[];
+
+/* ================= ХРАНИЛИЩЕ (localStorage) ================= */
+const store={
+ get(k){try{return JSON.parse(localStorage.getItem(k))||[]}catch(e){return[]}},
+ set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+};
+let lang=(()=>{try{return localStorage.getItem('rb_lang')||'ru'}catch(e){return'ru'}})();
+function articleSlug(id){if(id==='c_nicky')return 'nicky-roth';return String(id).replace(/^(c_|p_|ep_|l_|t_)/,'').replace(/_/g,'-')}
+function routeHref(r){
+ const u=new URLSearchParams();
+ if(r.v==='article')u.set('article',articleSlug(r.id));
+ else if(r.v==='cat')u.set('category',r.id);
+ else if(r.v==='plot'){u.set('page','plot');if(r.s!==undefined)u.set('season',r.s)}
+ else if(r.v==='search'){u.set('page','search');u.set('q',r.q||'')}
+ else if(r.v!=='home')u.set('page',r.v);
+ return u.toString()?'?'+u.toString():location.pathname;
+}
+function routeFromLocation(){
+ const p=new URLSearchParams(location.search);
+ if(p.has('article')){const slug=p.get('article');const id=Object.keys(OVERRIDES).find(k=>articleSlug(k)===slug)||allArticles().find(a=>articleSlug(a.id)===slug)?.id||(['c_','p_','l_','t_'].map(x=>x+slug.replace(/-/g,'_')).find(x=>/^(c_|p_|l_|t_)/.test(x)) )||(/^s\d+e\d+$/.test(slug)?'ep_'+slug:null);return id?{v:'article',id}:{v:'wiki'}}
+ if(p.has('category'))return {v:'cat',id:p.get('category')};
+ const page=p.get('page')||'home';
+ if(page==='plot')return {v:'plot',s:Number(p.get('season')||0)};
+ if(page==='search')return {v:'search',q:p.get('q')||''};
+ return {v:['home','news','wiki','fun','submit','mod'].includes(page)?page:'home'};
+}
+let route=routeFromLocation(), isMod=false, timer=null;
+const t=k=>(I18N[lang]&&I18N[lang][k])||I18N.ru[k]||k;
+const LANGS=['ru','ua','en'];
+const L=o=>(o&&(o[lang]||o.ru))||'';
+
+/* ================= ХЕЛПЕР БЕЗОПАСНОГО DOM ================= */
+function h(tag,attrs={},...kids){
+ const el=document.createElement(tag);
+ for(const[k,v]of Object.entries(attrs)){
+  if(k==='class')el.className=v;
+  else if(k.startsWith('on'))el.addEventListener(k.slice(2),v);
+  else el.setAttribute(k,v);
+ }
+ kids.flat().forEach(c=>el.append(c instanceof Node?c:document.createTextNode(c??'')));
+ return el;
+}
+function getOver(){try{return JSON.parse(localStorage.getItem('rb_over'))||{}}catch(e){return{}}}
+function setOver(o){try{localStorage.setItem('rb_over',JSON.stringify(o))}catch(e){alert('Storage is full')}}
+function allArticles(){
+ const seed=SEED.map(q=>{const x=q[lang]||q.ru;const lg=LONG[q.id]||{};return{id:q.id,cat:q.cat,ico:q.ico,col:q.col,title:x[0],text:x[1],info:q.info,src:'',long:lg[lang]||lg.ru||'',longFb:!lg[lang]&&!!lg.ru&&lang!=='ru'}});
+ const ov=getOver();
+ return [...seed,...PUBLISHED,...SERVER_PUB,...store.get('rb_approved')].map(a=>{
+  const o=Object.assign({},OVERRIDES[a.id],ov[a.id]);
+  if(!Object.keys(o).length)return a;
+  return Object.assign({},a,{title:(o.t&&o.t[lang])||a.title,text:(o.x&&o.x[lang])||a.text,long:(o.x&&o.x[lang])?'':a.long,photo:o.photo||a.photo});
+ });
+}
+function go(r){route=r;history.pushState({},'',routeHref(r));render();window.scrollTo(0,0)}
+window.addEventListener('popstate',()=>{route=routeFromLocation();render()});
+
+function updateSeoMetadata(){
+ const titleEl=document.querySelector('title'),descEl=document.querySelector('meta[name="description"]');
+ let title='Raven Brooks Wiki — Энциклопедия «Привет, сосед: Добро пожаловать в Рэйвен Брукс»';
+ let description='Фанатская вики-энциклопедия по мультсериалу Привет, сосед: Добро пожаловать в Рэйвен Брукс. Персонажи, локации, разбор серий, лор и теории.';
+ if(route.v==='article'){
+  const a=allArticles().find(x=>x.id===route.id);
+  if(a){title=a.title+' — '+(a.cat==='chars'?'персонаж':a.cat==='places'?'локация':a.cat==='eps'?'серия':a.cat==='lore'?'лор':'статья')+' | Raven Brooks Wiki';description=String(a.text||a.long||'').replace(/## /g,'').replace(/\s+/g,' ').trim().slice(0,250)}
+ }else if(route.v==='cat'){
+  const names={chars:'Персонажи',places:'Места',eps:'Серии',lore:'Лор',theo:'Теории'};
+  title=(names[route.id]||'Раздел')+' | Raven Brooks Wiki';
+  description='Статьи раздела «'+(names[route.id]||'Энциклопедия')+'» фанатской вики Raven Brooks Wiki: материалы о сериале «Привет, сосед: Добро пожаловать в Рэйвен Брукс».';
+ }else if(route.v==='plot'){title='Сюжет и серии — Raven Brooks Wiki';description='Сюжет мультсериала «Привет, сосед: Добро пожаловать в Рэйвен Брукс» и список серий по сезонам.'}
+ else if(route.v==='wiki'){title='Энциклопедия — Raven Brooks Wiki';description='Разделы энциклопедии: персонажи, места, серии, лор и теории мультсериала «Привет, сосед: Добро пожаловать в Рэйвен Брукс».'}
+ else if(route.v!=='home'){title=(route.v==='fun'?'Факты и квиз':route.v==='news'?'Новости':route.v==='submit'?'Предложить статью':'Модерация')+' | Raven Brooks Wiki';description='Фанатская энциклопедия по мультсериалу «Привет, сосед: Добро пожаловать в Рэйвен Брукс».'}
+ titleEl.textContent=title;descEl.setAttribute('content',description);
+}
+/* ================= РЕНДЕР ================= */
+function replay(){
+ const v=document.getElementById('view');v.classList.remove('enter');void v.offsetWidth;v.classList.add('enter');
+ [...v.querySelectorAll('.card,.ep')].forEach((e,i)=>{e.style.animationDelay=Math.min(i*45,450)+'ms'});
+}
+function render(){
+ clearInterval(timer);
+ document.documentElement.lang=({ru:'ru',ua:'uk',en:'en'})[lang];
+ document.getElementById('lang').textContent=lang.toUpperCase();
+ document.getElementById('search').placeholder=t('search');
+ document.getElementById('sideNote').textContent=t('note');
+ document.getElementById('footer').textContent=t('fNote');
+ updateSeoMetadata();
+ const nav=[['home',t('home')],['news',t('news')],['wiki',t('wiki')],['plot',t('plot')],['fun',t('fun')],['submit',t('submit')],['mod',t('mod')]];
+ const menu=document.getElementById('menu');menu.replaceChildren(
+  ...nav.map(([id,l])=>h('a',{href:routeHref({v:id}),class:route.v===id?'active':'',onclick:e=>{e.preventDefault();go({v:id})}},l)));
+ const active=nav.find(n=>n[0]===route.v);
+ document.getElementById('crumb').textContent='Raven Brooks / '+(active?active[1]:t('wiki'));
+ const view=document.getElementById('view');view.replaceChildren();
+ ({home:vHome,news:vNews,plot:vPlot,fun:vFun,wiki:vWiki,cat:vCat,article:vArticle,search:vSearch,submit:vSubmit,mod:vMod}[route.v]||vHome)(view);
+ if(route.v!=='search')replay();
+ {const ck=pageCommentKey();if(ck)view.append(commentsBox(ck))}
+ updateBadge();
+}
+
+function card(a){
+ const c=CATS.find(x=>x.id===a.cat);
+ return h('a',{class:'card card-link',href:routeHref({v:'article',id:a.id}),onclick:e=>{e.preventDefault();go({v:'article',id:a.id})}},
+  a.ico?av(a,56):h('div',{class:'ico'},c?c.ico:'📄'),a.cat==='chars'?'':h('span',{class:'tag'},t(a.cat)),h('h3',{},a.title),
+  h('p',{},a.text.slice(0,90)+(a.text.length>90?'…':'')));
+}
+
+function vHome(v){
+ const nums={d:h('b',{},'0'),h:h('b',{},'0'),m:h('b',{},'0'),s:h('b',{},'0')};
+ const box=(n,l)=>h('div',{},n,h('small',{},t(l)));
+ const label=h('p',{class:'sub',style:'margin:22px 0 0'},'');
+ const tick=()=>{
+  const d=FINALE-new Date();
+  if(d<=0){label.textContent=t('finaleDone');return}
+  label.textContent=t('finaleOn');
+  nums.d.textContent=Math.floor(d/864e5);nums.h.textContent=Math.floor(d/36e5)%24;
+  nums.m.textContent=Math.floor(d/6e4)%60;nums.s.textContent=Math.floor(d/1e3)%60;
+ };
+ tick();timer=setInterval(tick,1000);
+ v.append(h('section',{class:'hero'},h('div',{class:'hero-in'},
+  h('h1',{},t('hTitle')),h('p',{},t('hText')),
+  h('button',{class:'btn',onclick:()=>go({v:'wiki'})},t('hBtn')),
+  label,h('div',{class:'count',style:'margin-top:10px'},box(nums.d,'days'),box(nums.h,'hours'),box(nums.m,'min'),box(nums.s,'sec')))));
+ v.append(factBox(),catsSection());
+ const latest=allArticles().filter(a=>a.cat==='chars'||a.cat==='places').sort(()=>Math.random()-.5).slice(0,4);
+ v.append(h('section',{class:'section'},h('h2',{},t('latest')),h('div',{class:'grid',style:'margin-top:16px'},latest.map(card))));
+ v.append(h('section',{class:'home-seo'},
+  h('h2',{},'О мультсериале «Привет, сосед: Добро пожаловать в Рэйвен Брукс»'),
+  h('p',{},'«Привет, сосед: Добро пожаловать в Рэйвен Брукс» — анимационный сериал во вселенной Hello Neighbor. История разворачивается в загадочном городке Рейвен Брукс, куда переезжает семья Бейлс. Тринити знакомится с Ники Ротом и другими участниками Клуба изобретателей, после чего ребята начинают расследовать странности, связанные с их соседом Теодором Петерсоном.'),
+  h('p',{},'По мере развития сюжета расследование приводит героев к тайнам дома Петерсона, загадочным золотым монетам, Вороноликим и скрытым организациям города. Сериал раскрывает прошлое персонажей, связывает события между собой и отсылает к играм серии Hello Neighbor.'),
+  h('p',{},'На Raven Brooks Wiki собраны статьи о персонажах и местах, описания серий, сведения о лоре, ключевых предметах и фанатских теориях. Энциклопедия помогает разобраться в героях, событиях и загадках Рейвен Брукс; материалы проекта создаются поклонниками и могут дополняться сообществом.')
+ ));
+}
+function catsSection(){
+ return h('section',{class:'section'},h('h2',{},t('cats')),h('p',{class:'sub'},t('catsSub')),
+  h('div',{class:'grid'},CATS.map(c=>h('a',{class:'card card-link',href:routeHref({v:'cat',id:c.id}),onclick:e=>{e.preventDefault();go({v:'cat',id:c.id})}},
+   h('div',{class:'ico'},c.ico),h('h3',{},t(c.id)),h('p',{},t(c.id+'D'))))));
+}
+function vWiki(v){v.append(catsSection())}
+function vCat(v){
+ const list=allArticles().filter(a=>a.cat===route.id);
+ v.append(h('button',{class:'back',onclick:()=>go({v:'wiki'})},t('back')),h('h2',{style:'margin-bottom:16px'},t(route.id)),
+  list.length?h('div',{class:'grid'},list.map(card)):h('p',{class:'empty'},t('noRes')));
+}
+function longBody(t){return t.split(/\n\n+/).map(b=>b.startsWith('## ')?h('h3',{style:'margin:24px 0 10px;font-size:17px'},b.slice(3)):h('p',{style:'margin-bottom:12px'},b))}
+const ALLTXT={},norm=x=>String(x).toLowerCase().replace(/ё/g,'е');
+function allTxt(a){
+ if(ALLTXT[a.id]===undefined){const q=SEED.find(x=>x.id===a.id);
+  ALLTXT[a.id]=q?norm([q.ru,q.ua,q.en].filter(Boolean).map(x=>x.join(' ')).join(' ')+' '+JSON.stringify(LONG[a.id]||'')):''}
+ return ALLTXT[a.id];
+}
+function infobox(rows){
+ return h('aside',{class:'infobox'},h('h4',{},t('info')),h('dl',{},rows.filter(r=>r[1]!==undefined&&r[1]!=='').map(r=>[h('dt',{},t(r[0])),h('dd',{},typeof r[1]==='object'?L(r[1]):String(r[1]))])));
+}
+function editor(a){
+ const ov=getOver(),ti=h('input',{}),tx=h('textarea',{}),ph=h('input',{type:'file',accept:'image/*'});
+ ti.value=a.title;tx.value=a.long||a.text;
+ const save=async()=>{
+  const n=ov[a.id]=ov[a.id]||{};
+  n.t=Object.assign({},n.t,{[lang]:ti.value.trim()||a.title});
+  n.x=Object.assign({},n.x,{[lang]:tx.value});
+  if(ph.files[0]){const d=await shrink(ph.files[0]);if(d)n.photo=d}
+  setOver(ov);render();
+ };
+ const reset=()=>{delete ov[a.id];setOver(ov);render()};
+ const dl=()=>{const l=h('a',{href:a.photo,download:a.id+'.jpg'});document.body.append(l);l.click();l.remove()};
+ return h('div',{class:'article',style:'max-width:none;margin-top:18px'},h('h3',{},'✏️ '+t('edit')+' ('+lang.toUpperCase()+')'),h('p',{class:'sub'},t('editHint')),
+  h('div',{class:'form'},h('label',{},t('fTitle'),ti),h('label',{},t('fText'),tx),h('label',{},t('photo'),ph)),
+  h('div',{class:'row'},h('button',{class:'btn',onclick:save},t('save')),h('button',{class:'btn ghost',onclick:reset},t('reset')),
+  a.photo?h('button',{class:'btn ghost',onclick:dl},t('dlPhoto')+' '+a.id+'.jpg'):''));
+}
+function vArticle(v){
+ const all=allArticles(),a=all.find(x=>x.id===route.id);
+ if(!a)return go({v:'wiki'});
+ const isCh=a.cat==='chars',rows=[['catL',t(a.cat)],...(a.info||[])];
+ const art=h('article',{class:'article',style:'max-width:none'},
+  isCh?h('div',{class:'ttl'},portrait(a),h('h1',{style:'margin:0'},a.title)):h('h1',{},a.title),
+  a.cat==='theo'?h('div',{class:'msg warn'},t('theoryNote')):'',
+  a.long?[a.longFb?h('div',{class:'msg warn'},t('ruOnly')):'',...longBody(a.long)]:h('p',{},a.text),
+  a.src?h('p',{style:'margin-top:16px;font-size:12px;color:var(--muted)'},'📎 '+a.src):'',
+  a.id[0]==='u'?h('p',{style:'margin-top:16px;font-size:12px;color:var(--muted)'},t('by')):'');
+ const main=h('div',{},isCh?'':banner(a),art);
+ if(isMod)main.append(editor(a));
+ if(a.id.startsWith('ep_')){
+  const eps=all.filter(x=>x.id.startsWith('ep_')),i=eps.indexOf(a);
+  main.append(h('div',{class:'navep'},i>0?h('button',{class:'btn ghost',onclick:()=>go({v:'article',id:eps[i-1].id})},t('prev')):h('span'),i<eps.length-1?h('button',{class:'btn ghost',onclick:()=>go({v:'article',id:eps[i+1].id})},t('next')):''));
+ }
+ const rel=all.filter(x=>x.cat===a.cat&&x.id!==a.id&&!x.id.startsWith('ep_')).sort(()=>Math.random()-.5).slice(0,3);
+ if(rel.length&&!isCh)main.append(h('h3',{style:'margin:30px 0 14px'},t('related')),h('div',{class:'grid',style:'grid-template-columns:repeat(3,minmax(0,1fr))'},rel.map(card)));
+ v.append(h('button',{class:'back',onclick:()=>go({v:'cat',id:a.cat})},t('back')),isCh?h('div',{},main):h('div',{class:'wikiwrap'},main,infobox(rows)));
+}
+function vSearch(v){
+ const q=norm(route.q);
+ const res=allArticles().filter(a=>norm(a.title+' '+a.text).includes(q)||allTxt(a).includes(q));
+ v.append(h('h2',{style:'margin-bottom:16px'},'🔎 '+route.q),
+  res.length?h('div',{class:'grid'},res.map(card)):h('p',{class:'empty'},t('noRes')));
+}
+
+const fbOn=()=>!!(FB.apiKey&&FB.projectId);
+const fsBase=()=>'https://firestore.googleapis.com/v1/projects/'+FB.projectId+'/databases/(default)/documents';
+const fsHead=auth=>Object.assign({'Content-Type':'application/json'},fbToken?{Authorization:'Bearer '+fbToken}:{});
+const toFs=o=>{const f={};for(const k in o)if(o[k]!==undefined&&o[k]!==null)f[k]={stringValue:String(o[k])};return{fields:f}};
+const fromFs=d=>{const o={id:d.name.split('/').pop()};for(const k in(d.fields||{}))o[k]=d.fields[k].stringValue;return o};
+async function fsCheck(r){
+ if(r.ok)return r;
+ let m='';try{m=(await r.json()).error.message||''}catch(e){}
+ const e=new Error(r.status+' '+m);e.status=r.status;throw e;
+}
+const needAuth=auth=>{if(auth&&!fbToken){const e=new Error('401');e.status=401;throw e}};
+function errMsg(e){
+ const m=String(e&&e.message||e);
+ if(m==='off')return t('srvOff');
+ if(e&&e.status===401)return t('errAuth');
+ if(e&&e.status===403||/PERMISSION/i.test(m))return t('errPerm');
+ if(/Failed to fetch|NetworkError|Load failed/i.test(m))return t('errNet');
+ return t('srvErr')+' ('+m.slice(0,120)+')';
+}
+async function fsList(col,auth){
+ needAuth(auth);
+ let out=[],tok='';
+ for(let i=0;i<10;i++){
+  const r=await fsCheck(await fetch(fsBase()+'/'+col+'?pageSize=300&key='+FB.apiKey+(tok?'&pageToken='+encodeURIComponent(tok):''),{headers:auth&&fbToken?{Authorization:'Bearer '+fbToken}:{}}));
+  const j=await r.json();out=out.concat((j.documents||[]).map(fromFs));
+  if(!j.nextPageToken)break;tok=j.nextPageToken;
+ }
+ return out;
+}
+async function fsAdd(col,o,auth){
+ needAuth(auth);
+ const r=await fsCheck(await fetch(fsBase()+'/'+col+'?key='+FB.apiKey,{method:'POST',headers:fsHead(auth),body:JSON.stringify(toFs(o))}));
+ return fromFs(await r.json());
+}
+async function fsDel(col,id){
+ needAuth(true);
+ await fsCheck(await fetch(fsBase()+'/'+col+'/'+id+'?key='+FB.apiKey,{method:'DELETE',headers:fsHead(true)}));
+}
+async function fbLogin(pw){
+ try{await rbAuth.setPersistence(firebase.auth.Auth.Persistence.LOCAL);await rbAuth.signInWithEmailAndPassword(FB.modEmail,pw);return true}
+ catch(e){return e&&e.code&&e.code.startsWith('auth/network')?'net':false}
+}
+async function refreshPub(){
+ try{const docs=[...(await fsList('published')).map(d=>({...d})),...(await fsList('published_articles')).map(d=>({...d}))];
+   SERVER_PUB=docs.map(d=>({id:'u'+d.id,cat:d.cat,title:d.title,text:d.text,src:d.src,ico:d.ico,photo:d.photo,author:d.author||'сообщество'}));render()}catch(e){}
+}
+const srvFields=d=>({cat:d.cat,title:d.title,text:d.text,src:d.src||'',ico:d.ico||'',photo:d.photo||''});
+async function loadSrv(pbox,abox){
+ try{
+  const pl=await fsList('pending',true),al=await fsList('published',true);
+  const view=(d,btns)=>h('div',{class:'article',style:'margin-bottom:12px;max-width:none'},h('span',{class:'chip'},catIco(d.cat)+' '+t(d.cat)),
+   d.photo&&d.photo.startsWith('data:image/')?h('img',{class:'pimg',src:d.photo,alt:''}):'',
+   h('h1',{style:'font-size:18px;margin:10px 0'},d.title),h('p',{},d.text),d.src?h('p',{style:'font-size:12px;color:var(--muted)'},'📎 '+d.src):'',h('div',{class:'row'},btns));
+  const redo=async()=>{await loadSrv(pbox,abox);refreshPub()};
+  pbox.replaceChildren(...(pl.length?pl.map(d=>view(d,[
+   h('button',{class:'btn',onclick:async()=>{try{await fsAdd('published_articles',{...srvFields(d),author:d.displayName||'сообщество',uid:d.uid||''},true);await fsDel('pending',d.id);redo()}catch(e){alert(errMsg(e))}}},t('ok')+' → '+t(d.cat)),
+   h('button',{class:'btn danger',onclick:()=>rejectWithReason('pending',d,'article',redo)},t('no'))])):[h('p',{class:'empty'},t('mEmpty'))]));
+  abox.replaceChildren(...al.map(d=>view(d,[h('button',{class:'btn ghost',onclick:async()=>{try{await fsDel('published',d.id);redo()}catch(e){alert(errMsg(e))}}},t('del'))])));
+ }catch(e){pbox.replaceChildren(h('div',{class:'msg warn'},errMsg(e)))}
+}
+
+
+async function rejectWithReason(collection,item,kind,done){
+ const reason=prompt('Причина отказа пользователю:');if(reason===null)return;
+ try{
+  if(item.uid)await fsAdd('notifications',{uid:item.uid,type:'rejection',kind,text:'Вороноликий отклонил '+(kind==='article'?'статью':'комментарий')+'. Причина: '+reason,author:'Вороноликий',created:new Date().toISOString(),read:'false'},true);
+  await fsDel(collection,item.id);done();
+ }catch(e){alert(errMsg(e))}
+}
+
+/* ===== НОВОСТИ, КОММЕНТАРИИ, СЧЁТЧИК (только Firestore) ===== */
+const PUBC='published_comments',PENDC='pending_comments',NEWS='news',NEWSC='news_comments';
+const BAD_RU=[/^(?:не|ни|на|по|за|от|до|из|вы|раз|рас|под|при|об|пере|про|с|у|в|во|вз|вс|недо|о|а)?(?:ху[йеяи]|пизд|пезд|бляд|блят|еб[ауыиеёл]|залуп|мудак|мудил|пидор|пидар|пидр|гандон|долбоеб|шлюх)/,/^уеб/,/^бля$/,/^сук(?:а|и|е|у|ой)?$/,/^суч(?:ар|к|ь)/,/^манд[аыуе]$/];
+const BAD_EN=[/^(?:mother)?fuck/,/^shit(?!ake)/,/^bitch/,/^cunt/,/^ashole/,/^bastard/,/^whore/,/^slut/,/^(?:niger|niga)s?$/,/^fagot/,/^dickhead/,/^pusy$/];
+function normW(w){
+ w=w.toLowerCase().replace(/ё/g,'е').replace(/^[^\p{L}\p{N}@$]+|[^\p{L}\p{N}@$]+$/gu,'');
+ w=w.replace(/[01345@$]/g,c=>({'0':'o','1':'i','3':'e','4':'a','5':'s','@':'a','$':'s'})[c]).replace(/[^a-zа-я]/g,'');
+ const cyr=w.replace(/[acepxyko]/g,c=>({a:'а',c:'с',e:'е',p:'р',x:'х',y:'у',k:'к',o:'о'})[c]);
+ return [w,cyr].map(x=>x.replace(/(.)\1+/g,'$1'));
+}
+function badWord(text){
+ const out=[];let run='';
+ for(const w of String(text).split(/\s+/)){if(w.length===1){run+=w}else{if(run){out.push(run);run=''}out.push(w)}}
+ if(run)out.push(run);
+ return out.some(w=>{if(!w)return false;const v=normW(w);return BAD_EN.some(r=>r.test(v[0]))||BAD_RU.some(r=>r.test(v[1]))});
+}
+let lastCm=0,VIS=null,visAt=0;
+const byCreated=(a,b)=>(a.created||'')<(b.created||'')?-1:1;
+const cFields=c=>({article:c.article,text:c.text,created:c.created||new Date().toISOString()});
+const fmtDate=iso=>{try{return new Date(iso).toLocaleDateString(({ru:'ru-RU',ua:'uk-UA',en:'en-GB'})[lang],{day:'numeric',month:'long',year:'numeric'})}catch(e){return String(iso||'').slice(0,10)}};
+const safeUrl=u=>{try{const x=new URL(String(u).trim());return(x.protocol==='https:'||x.protocol==='http:')?x.href:''}catch(e){return''}};
+const spam=()=>{const n=Date.now();if(n-lastCm<10000){const e=new Error('wait');e.wait=true;throw e}lastCm=n};
+function cview(c,del){
+ const parts=[h('b',{class:c.moderator?'mod-author':''},c.moderator?'Вороноликий':(c.displayName||'Гость')),h('small',{},' · '+fmtDate(c.created)),h('p',{},c.text)];
+ if(isMod&&!c.moderator){const reply=h('textarea',{maxlength:'1000',placeholder:'Ответить пользователю…'});parts.push(reply,h('button',{class:'btn ghost',onclick:async()=>{try{if(c.uid)await fsAdd('notifications',{uid:c.uid,type:'comment_reply',text:reply.value,author:'Вороноликий',created:new Date().toISOString(),read:'false'},true);await fsAdd(PUBC,{article:c.article,text:reply.value,created:new Date().toISOString(),displayName:'Вороноликий',moderator:true,uid:''},true);alert('Ответ отправлен.');}catch(e){alert(errMsg(e))}}},'Ответить'))}
+ if(del)parts.push(h('button',{class:'btn ghost',onclick:del},t('del')));
+ return h('div',{class:'cm'},...parts)
+}
+function cbox(onSend){
+ const tx=h('textarea',{maxlength:'1000',placeholder:t('yourCmt')}),msg=h('div');
+ const btn=h('button',{class:'send',type:'button',title:t('addCmt'),'aria-label':t('addCmt')},'➤');
+ btn.onclick=async()=>{
+  const text=tx.value.trim();
+  if(text.length<3){msg.replaceChildren(h('div',{class:'msg warn'},t('cmtShort')));return}
+  if(badWord(text)){msg.replaceChildren(h('div',{class:'msg warn'},t('cmtBad')));return}
+  btn.disabled=true;
+  try{const note=await onSend(text);tx.value='';msg.replaceChildren(h('div',{class:'msg'},note))}
+  catch(e){msg.replaceChildren(h('div',{class:'msg warn'},e&&e.wait?t('cmtWait'):errMsg(e)))}
+  btn.disabled=false;
+ };
+ return h('div',{},h('div',{class:'cbox'},tx,btn),msg);
+}
+
+async function shrinkReport(file){
+ const data=await new Promise(resolve=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=()=>resolve('');r.readAsDataURL(file)});
+ if(!data)return '';
+ const img=await new Promise(resolve=>{const i=new Image();i.onload=()=>resolve(i);i.onerror=()=>resolve(null);i.src=data});
+ if(!img)return '';
+ let scale=Math.min(1,1000/Math.max(img.width,img.height)),canvas=document.createElement('canvas'),url='';
+ for(let pass=0;pass<8;pass++){canvas.width=Math.max(1,Math.round(img.width*scale));canvas.height=Math.max(1,Math.round(img.height*scale));canvas.getContext('2d').drawImage(img,0,0,canvas.width,canvas.height);let q=.78;url=canvas.toDataURL('image/jpeg',q);while(url.length>270000&&q>.35){q-=.08;url=canvas.toDataURL('image/jpeg',q)}if(url.length<=270000)return url;scale*=.78}
+ return url.length<=270000?url:'';
+}
+function reportWidget(){
+ const link=h('a',{class:'problem-link',href:'#'},'Сообщить о проблеме'),wrap=h('div',{style:'display:none;margin-top:12px'}),tx=h('textarea',{maxlength:'2000',placeholder:'Опишите проблему…'}),ph=h('input',{type:'file',accept:'image/*'}),msg=h('div');
+ link.onclick=e=>{e.preventDefault();wrap.style.display=wrap.style.display==='none'?'block':'none'};
+ const send=h('button',{class:'btn',onclick:async()=>{if(tx.value.trim().length<5){msg.textContent='Опишите проблему подробнее.';return}
+ try{const photo=ph.files[0]?await shrinkReport(ph.files[0]):'';if(ph.files[0]&&!photo)throw new Error('Не удалось сжать фото до 200 КБ.');await fsAdd('reports',{text:tx.value.trim(),photo,status:'open',created:new Date().toISOString(),...userFields()});tx.value=ph.value='';msg.textContent='Сообщение отправлено.'}catch(e){msg.textContent=errMsg(e)}}},'Отправить');
+ wrap.append(tx,h('label',{},'Прикрепить фото (необязательно)',ph),send,msg);return h('div',{},link,wrap)
+}
+async function loadReports(box){
+ try{const rows=await fsList('reports',true);box.replaceChildren(...(rows.filter(r=>r.status!=='closed').map(r=>{
+ const reply=h('textarea',{placeholder:'Ответ пользователю…',maxlength:'1500'});
+ return h('div',{class:'article',style:'max-width:none;margin-bottom:12px'},h('p',{},r.displayName||'Гость'),h('p',{},r.text),r.photo?h('img',{class:'pimg',src:r.photo}):'',reply,h('button',{class:'btn',onclick:async()=>{try{if(r.uid)await fsAdd('notifications',{uid:r.uid,type:'report_reply',text:reply.value,author:'Вороноликий',created:new Date().toISOString(),read:'false'},true);await fsAdd('reports',{...r,status:'closed',reply:reply.value,replyAuthor:'Вороноликий'},true);await fsDel('reports',r.id);loadReports(box)}catch(e){alert(errMsg(e))}}},'Ответить'));
+ })));}catch(e){box.replaceChildren(h('div',{class:'msg warn'},errMsg(e)))}
+}
+async function loadNotifications(){
+ if(!rbUser)return;
+ try{
+  const ns=await fsList('notifications',true),mine=ns.filter(n=>n.uid===rbUser.uid&&!n.read);
+  const bar=document.getElementById('authbar');if(!bar)return;
+  let panel=document.getElementById('rb-notices');if(panel)panel.remove();
+  if(mine.length){panel=h('div',{id:'rb-notices',style:'position:absolute;right:5%;top:64px;z-index:80;max-width:340px;background:#20232c;border:1px solid #ffd70066;border-radius:9px;padding:12px;box-shadow:0 8px 24px #0009'});
+   panel.append(h('b',{class:'mod-author'},'Уведомления модератора'));
+   mine.forEach(n=>panel.append(h('p',{style:'font-size:12px;line-height:1.6;margin-top:8px'},h('b',{class:'mod-author'},n.author||'Вороноликий'),': '+n.text)));
+   bar.append(panel);
+  }
+ }catch(e){}
+}
+
+/* комментарии под статьями и разделами: только через модерацию */
+function commentsBox(key){
+ const head=h('h3',{},t('comments')),list=h('div');
+ const draw=l=>{
+  const mine=l.filter(c=>c.article===key).sort(byCreated);
+  head.textContent=t('comments')+' ('+mine.length+')';
+  list.replaceChildren(...(mine.length?mine.map(c=>cview(c,isMod?async()=>{try{await fsDel(PUBC,c.id);reload()}catch(e){alert(errMsg(e))}}:null)):[h('p',{class:'empty'},t('noCmt'))]));
+ };
+ const reload=()=>{
+  if(!fbOn()){list.replaceChildren(h('div',{class:'msg warn'},t('srvOff')));return}
+  fsList(PUBC).then(draw).catch(e=>list.replaceChildren(h('div',{class:'msg warn'},errMsg(e))));
+ };
+ draw([]);reload();
+ return h('section',{class:'cmts'},head,list,h('h3',{style:'font-size:15px;margin:18px 0 10px'},t('addCmt')),
+  cbox(async text=>{if(!fbOn())throw new Error('off');spam();await fsAdd(PENDC,{article:key,text:text.slice(0,1000),created:new Date().toISOString(),...userFields()});return t('cmtSent')}),
+   reportWidget());
+}
+function pageCommentKey(){
+ switch(route.v){
+  case 'home':return 'home';case 'wiki':return 'wiki';case 'fun':return 'fun';
+  case 'cat':return 'cat:'+route.id;case 'article':return 'art:'+route.id;case 'plot':return 'plot:'+plotS;
+  default:return '';
+ }
+}
+/* панель модератора: комментарии на проверке */
+async function loadCm(pbox,abox){
+ try{
+  const pl=await fsList(PENDC,true),al=await fsList(PUBC,true),all=allArticles();
+  const ttl=k=>{const id=String(k).replace(/^art:/,'');const a=all.find(x=>x.id===id);return a?a.title:k};
+  const view=(c,btns)=>h('div',{class:'article',style:'margin-bottom:12px;max-width:none'},h('span',{class:'chip'},'📄 '+ttl(c.article)),
+   h('p',{style:'margin-top:10px'},c.text),h('p',{style:'font-size:12px;color:var(--muted)'},(c.displayName||'Гость')+' · '+fmtDate(c.created)),h('div',{class:'row'},btns));
+  const redo=()=>loadCm(pbox,abox);
+  pbox.replaceChildren(...(pl.length?pl.sort(byCreated).map(c=>view(c,[
+   h('button',{class:'btn',onclick:async()=>{try{await fsAdd(PUBC,{...cFields(c),uid:c.uid||'',displayName:c.displayName||'Гость',moderator:false},true);await fsDel(PENDC,c.id);redo()}catch(e){alert(errMsg(e))}}},t('ok')),
+   h('button',{class:'btn danger',onclick:()=>rejectWithReason(PENDC,c,'comment',redo)},t('no'))])):[h('p',{class:'empty'},t('mEmpty'))]));
+  abox.replaceChildren(...al.sort(byCreated).map(c=>view(c,[h('button',{class:'btn ghost',onclick:async()=>{try{await fsDel(PUBC,c.id);redo()}catch(e){alert(errMsg(e))}}},t('del'))])));
+ }catch(e){pbox.replaceChildren(h('div',{class:'msg warn'},errMsg(e)))}
+}
+/* новости */
+function newsForm(done){
+ const ti=h('input',{maxlength:'120'}),tx=h('textarea',{maxlength:'8000'}),sr=h('input',{maxlength:'300',placeholder:'https://'}),ph=h('input',{type:'file',accept:'image/*'}),msg=h('div');
+ const go2=h('button',{class:'btn',type:'button'},t('newsPub'));
+ go2.onclick=async()=>{
+  if(!ti.value.trim()||tx.value.trim().length<10){msg.replaceChildren(h('div',{class:'msg warn'},t('newsFill')));return}
+  let url='';if(sr.value.trim()){url=safeUrl(sr.value);if(!url){msg.replaceChildren(h('div',{class:'msg warn'},t('newsBadUrl')));return}}
+  go2.disabled=true;
+  try{
+   const photo=ph.files[0]?await shrink(ph.files[0]):'';
+   await fsAdd(NEWS,{title:ti.value.trim(),text:tx.value.trim(),src:url,photo,created:new Date().toISOString()},true);
+   ti.value=tx.value=sr.value=ph.value='';msg.replaceChildren(h('div',{class:'msg'},t('newsDone')));done();
+  }catch(e){msg.replaceChildren(h('div',{class:'msg warn'},errMsg(e)))}
+  go2.disabled=false;
+ };
+ return h('div',{class:'article',style:'max-width:none;margin-bottom:24px'},h('h3',{style:'margin-bottom:12px'},'📰 '+t('newsNew')),
+  h('div',{class:'form'},h('label',{},t('newsTitle'),ti),h('label',{},t('newsText'),tx),h('label',{},t('newsSrc'),sr),h('label',{},t('newsPhoto'),ph),go2),msg);
+}
+async function vNews(v){
+ v.append(h('h2',{},t('news')),h('p',{class:'sub'},t('newsSub')));
+ if(!fbOn()){v.append(h('div',{class:'msg warn'},t('srvOff')));return}
+ const box=h('div',{},h('p',{class:'empty'},t('loading'))),drawers=[];let comments=[];
+ const redrawAll=()=>drawers.forEach(f=>f());
+ const loadComments=async()=>{try{comments=await fsList(NEWSC);redrawAll()}catch(e){drawers.forEach(f=>f(errMsg(e)))}};
+ const post=n=>{
+  const clist=h('div'),chead=h('h4',{style:'margin:18px 0 8px;font-size:14px'},t('comments'));
+  drawers.push(err=>{
+   if(typeof err==='string'){clist.replaceChildren(h('div',{class:'msg warn'},err));return}
+   const mine=comments.filter(c=>c.newsId===n.id).sort(byCreated);
+   chead.textContent=t('comments')+' ('+mine.length+')';
+   clist.replaceChildren(...(mine.length?mine.map(c=>cview(c,isMod?async()=>{try{await fsDel(NEWSC,c.id);comments=comments.filter(x=>x.id!==c.id);redrawAll()}catch(e){alert(errMsg(e))}}:null)):[h('p',{class:'empty'},t('noCmt'))]));
+  });
+  const u=safeUrl(n.src);
+  return h('article',{class:'article',style:'max-width:none;margin-bottom:22px'},
+   h('h1',{style:'font-size:22px;margin-bottom:6px'},n.title),h('small',{style:'color:var(--muted)'},'📅 '+fmtDate(n.created)),
+   n.photo&&n.photo.startsWith('data:image/')?h('img',{class:'nimg',src:n.photo,alt:''}):'',
+   h('p',{style:'margin-top:12px'},n.text),
+   u?h('p',{style:'margin-top:12px;font-size:13px'},'🔗 '+t('srcLink')+': ',h('a',{href:u,target:'_blank',rel:'noopener noreferrer',style:'color:#d66b73;text-decoration:underline'},new URL(u).hostname)):'',
+   isMod?h('div',{class:'row'},h('button',{class:'btn ghost',onclick:async()=>{
+    try{await fsDel(NEWS,n.id);for(const c of comments.filter(x=>x.newsId===n.id)){try{await fsDel(NEWSC,c.id)}catch(e){}}load()}catch(e){alert(errMsg(e))}}},'🗑 '+t('newsDel'))):'',
+   chead,clist,cbox(async text=>{
+    spam();
+    const d=await fsAdd(NEWSC,{newsId:n.id,text:text.slice(0,1000),created:new Date().toISOString(),...userFields()});
+    comments.push({id:d.id,newsId:n.id,text:text.slice(0,1000),created:new Date().toISOString()});redrawAll();return t('cmtPosted');
+   }));
+ };
+ const load=async()=>{
+  try{
+   const items=(await fsList(NEWS)).sort((a,b)=>byCreated(b,a));
+   drawers.length=0;
+   box.replaceChildren(...(items.length?items.map(post):[h('p',{class:'empty'},t('newsEmpty'))]));
+   await loadComments();
+  }catch(e){box.replaceChildren(h('div',{class:'msg warn'},errMsg(e)))}
+ };
+ if(isMod)v.append(newsForm(()=>load()));
+ v.append(box);await load();
+}
+/* счётчик посещений: +1 за сессию; число видит только модератор */
+let visitedMem=false;
+async function visitInit(){
+ if(!fbOn())return;
+ try{
+  let done=visitedMem;try{done=done||sessionStorage.getItem('rb_vs')==='1'}catch(e){}
+  if(done)return;
+  visitedMem=true;
+  await fsCheck(await fetch(fsBase()+':commit?key='+FB.apiKey,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({writes:[{transform:{document:'projects/'+FB.projectId+'/databases/(default)/documents/stats/visits',fieldTransforms:[{fieldPath:'count',increment:{integerValue:'1'}}]}}]})}));
+  try{sessionStorage.setItem('rb_vs','1')}catch(e){}
+ }catch(e){visitedMem=false}
+}
+async function updateBadge(){
+ const el=document.getElementById('visits');if(!el)return;
+ if(!(isMod&&fbOn())){el.style.display='none';return}
+ el.style.display='block';
+ if(VIS!==null&&Date.now()-visAt<15000){el.textContent='👁 '+VIS;return}
+ try{
+  const d=await(await fsCheck(await fetch(fsBase()+'/stats/visits?key='+FB.apiKey,{headers:{Authorization:'Bearer '+fbToken}}))).json();
+  VIS=Number(d.fields.count.integerValue).toLocaleString('ru-RU');visAt=Date.now();el.textContent='👁 '+VIS;el.title='';
+ }catch(e){
+  if(e&&e.status===404){VIS='0';visAt=Date.now();el.textContent='👁 0'}
+  else{el.textContent='👁 ⚠';el.title=errMsg(e)}
+ }
+}
+function shrink(f){return new Promise(r=>{const rd=new FileReader();rd.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,600/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);r(c.toDataURL('image/jpeg',.7))};im.onerror=()=>r('');im.src=rd.result};rd.onerror=()=>r('');rd.readAsDataURL(f)})}
+const catIco=id=>(CATS.find(c=>c.id===id)||{}).ico;
+function vSubmit(v){
+ const ti=h('input',{maxlength:'80',required:''}),tx=h('textarea',{maxlength:'5000'}),sr=h('input',{maxlength:'200'}),ph=h('input',{type:'file',accept:'image/*'});
+ const sel=h('select',{},CATS.map(c=>h('option',{value:c.id},t(c.id))));
+ const msg=h('div');
+ const f=h('form',{class:'form',onsubmit:async e=>{
+  e.preventDefault();
+  if(!ti.value.trim()||tx.value.trim().length<40){msg.replaceChildren(h('div',{class:'msg warn'},t('tooShort')));return}
+  const item={id:'u'+Date.now(),cat:sel.value,title:ti.value.trim(),text:tx.value.trim(),src:sr.value.trim(),ico:catIco(sel.value),...userFields()};
+  const code=btoa(unescape(encodeURIComponent(JSON.stringify(item))));
+  if(ph.files[0])item.photo=await shrink(ph.files[0]);
+  if(fbOn()){
+   try{await fsAdd('pending',{...srvFields(item),uid:item.uid,displayName:item.displayName});ti.value=tx.value=sr.value=ph.value='';msg.replaceChildren(h('div',{class:'msg'},t('sent')));return}
+   catch(err){msg.replaceChildren(h('div',{class:'msg warn'},errMsg(err)));return}
+  }
+  const p=store.get('rb_pending');p.push(item);store.set('rb_pending',p);
+  ti.value=tx.value=sr.value=ph.value='';
+  const ta=h('textarea',{class:'code',readonly:''});ta.value=code;
+  msg.replaceChildren(h('div',{class:'msg'},t('sent')),h('p',{class:'sub'},t('codeHint')),ta);
+ }},
+  h('label',{},t('fTitle'),ti),h('label',{},t('fCat'),sel),h('label',{},t('fText'),tx),h('label',{},t('photo'),ph),h('label',{},t('fSrc'),sr),
+  h('button',{class:'btn',type:'submit'},t('fSend')));
+ v.append(h('h2',{},t('sTitle')),h('p',{class:'sub'},t('sSub')),msg,f);
+}
+function vMod(v){
+ v.append(h('h2',{style:'margin-bottom:16px'},t('mTitle')));
+ if(!isMod){
+  const pw=h('input',{type:'password'}),msg=h('div');
+  v.append(h('form',{class:'form',onsubmit:async e=>{e.preventDefault();
+    const ok=fbOn()?await fbLogin(pw.value):pw.value===MOD_PASS;
+    if(ok===true){isMod=true;try{sessionStorage.setItem('rb_mod','1')}catch(x){}render()}else msg.replaceChildren(h('div',{class:'msg warn'},t(ok==='net'?'errNet':'mBad')))}},
+   msg,h('label',{},t('mPass'),pw),h('button',{class:'btn',type:'submit'},t('mLogin'))));
+  return;
+ }
+ v.append(h('button',{class:'btn ghost',onclick:()=>{isMod=false;try{sessionStorage.removeItem('rb_mod')}catch(e){}render()}},t('logout')));
+ if(fbOn()){const pb=h('div'),ab=h('div');v.append(h('h3',{style:'margin:10px 0 12px'},'🌐 '+t('mPending')),pb,h('h3',{style:'margin:24px 0 12px'},'🌐 '+t('srvPub')),ab);loadSrv(pb,ab)}
+ if(fbOn()){const rp=h('div');v.append(h('h3',{style:'margin:24px 0 12px'},'Сообщения о проблемах'),rp);loadReports(rp);const cp=h('div'),ca=h('div');v.append(h('h3',{style:'margin:24px 0 12px'},'💬 '+t('cmtPending')),cp,h('h3',{style:'margin:24px 0 12px'},'💬 '+t('cmtPub')),ca);loadCm(cp,ca)}
+ const pend=store.get('rb_pending'),appr=store.get('rb_approved');
+ const item=(a,btns)=>h('div',{class:'article',style:'margin-bottom:12px;max-width:none'},h('span',{class:'chip'},catIco(a.cat)+' '+t(a.cat)),
+  a.photo&&a.photo.startsWith('data:image/')?h('img',{class:'pimg',src:a.photo,alt:''}):'',
+  h('h1',{style:'font-size:18px;margin:10px 0'},a.title),h('p',{},a.text),a.src?h('p',{style:'font-size:12px;color:var(--muted)'},'📎 '+a.src):'',h('div',{class:'row'},btns));
+ v.append(h('h3',{style:'margin:10px 0 12px'},t('mPending')+' ('+pend.length+')'));
+ if(!pend.length)v.append(h('p',{class:'empty'},t('mEmpty')));
+ pend.forEach(a=>v.append(item(a,[
+  h('button',{class:'btn',onclick:()=>{store.set('rb_approved',[...appr,a]);store.set('rb_pending',pend.filter(x=>x.id!==a.id));render()}},t('ok')+' → '+t(a.cat)),
+  h('button',{class:'btn ghost',onclick:()=>{store.set('rb_pending',pend.filter(x=>x.id!==a.id));render()}},t('no'))])));
+ v.append(h('h3',{style:'margin:30px 0 12px'},t('mApproved')+' ('+appr.length+')'));
+ appr.forEach(a=>v.append(item(a,[h('button',{class:'btn ghost',onclick:()=>{store.set('rb_approved',appr.filter(x=>x.id!==a.id));render()}},t('del'))])));
+ const ovAll=getOver(),ovOut={};Object.keys(ovAll).forEach(k=>{ovOut[k]={t:ovAll[k].t,x:ovAll[k].x}});
+ const ovta=h('textarea',{class:'code',readonly:''});ovta.value=JSON.stringify(ovOut);
+ const imp=h('textarea',{class:'code'}),exp=h('textarea',{class:'code',readonly:''});exp.value=JSON.stringify(appr);
+ v.append(h('h3',{style:'margin:30px 0 6px'},t('impT')),h('p',{class:'sub'},t('impHint')),imp,
+  h('div',{class:'row'},h('button',{class:'btn',onclick:()=>{try{
+   const o=JSON.parse(decodeURIComponent(escape(atob(imp.value.trim()))));
+   if(!o||typeof o.title!=='string'||typeof o.text!=='string'||!CATS.some(c=>c.id===o.cat))throw 0;
+   const p=store.get('rb_pending');p.push({id:'u'+Date.now(),cat:o.cat,title:o.title.slice(0,80),text:o.text.slice(0,5000),src:String(o.src||'').slice(0,200),ico:catIco(o.cat)});
+   store.set('rb_pending',p);render()}catch(e){alert(t('badCode'))}}},t('impBtn'))),
+  h('h3',{style:'margin:30px 0 6px'},t('expT')),h('p',{class:'sub'},t('expHint')),exp,
+  h('div',{class:'row'},h('button',{class:'btn ghost',onclick:()=>{exp.select();try{navigator.clipboard.writeText(exp.value)}catch(e){}}},t('copy'))),
+  h('h3',{style:'margin:30px 0 6px'},t('ovT')),h('p',{class:'sub'},t('ovHint')),ovta,
+  h('div',{class:'row'},h('button',{class:'btn ghost',onclick:()=>{ovta.select();try{navigator.clipboard.writeText(ovta.value)}catch(e){}}},t('copy'))),
+  h('h3',{style:'margin:30px 0 6px'},t('photosT')),h('p',{class:'sub'},t('photosHint')),
+  h('p',{style:'font-size:11px;color:var(--muted);line-height:2;word-break:break-all'},[...allArticles().map(a=>a.id),'season1','season2','season3'].map(i=>'img/'+i+'.jpg').join('  ')));
+}
+
+/* ===== ПЕРСОНАЖИ: [id, иконка, цвет, имя RU, текст RU, имя UA, текст UA] ===== */
+const CH=[
+['trinity','🔦','#4f7ba8','Тринити Бейлс','Новенькая в городе: семья Бейлс переезжает в дом напротив Мистера Петерсона. Главная героиня сериала, она ведёт расследование и всё упорнее идёт по следу Воронолицых. Озвучивает Кимберли Вудс.','Трініті Бейлс','Нова мешканка міста: родина Бейлс переїжджає в будинок навпроти Містера Петерсона. Головна героїня серіалу, вона веде розслідування й дедалі впертіше йде слідом за Вороноликими. Озвучує Кімберлі Вудс.'],
+['nicky','🎒','#c08a3e','Ники Рот','Одержим тайнами подвала Петерсона и первым втягивает Тринити в расследование. Во 2 сезоне справляется с последствиями пережитого. Озвучивает Кирэн Уолтон.','Ніки Рот','Одержимий таємницями підвалу Петерсона й першим утягує Трініті в розслідування. У 2 сезоні справляється з наслідками пережитого. Озвучує Кірен Волтон.'],
+['maritza','📚','#9a5fa8','Маритза Эспозито','Участница Клуба изобретателей, сестра Энцо. Во 2 сезоне Воронолицый утаскивает её в туннели под школой. Озвучивает Луси Кристиан.','Марітца Еспозіто','Учасниця Клубу винахідників, сестра Енцо. У 2 сезоні Вороноликий затягує її в тунелі під школою. Озвучує Люсі Крістіан.'],
+['enzo','🥷','#3f8f7a','Энцо Эспозито','Участник Клуба изобретателей, брат Маритзы. В титрах значится также как Ниндзя-кид. Озвучивает Гизель Фернандес.','Енцо Еспозіто','Учасник Клубу винахідників, брат Марітци. У титрах також значиться як Ніндзя-кід. Озвучує Гізель Фернандес.'],
+['ivan','🛠️','#c9703a','Иван Торре','Участник Клуба изобретателей, любит технику: во 2 сезоне у него есть дрон. В 3 сезоне вместе с Финчем и Тринити идёт расследовать парк «Золотое яблоко». Озвучивает Тодд Хаберкорн.','Іван Торре','Учасник Клубу винахідників, любить техніку: у 2 сезоні має дрон. У 3 сезоні разом із Фінчем і Трініті йде розслідувати парк «Золоте яблуко». Озвучує Тодд Габеркорн.'],
+['finch','📷','#6a8f3f','Финч','Участник Клуба изобретателей, снимает всё подозрительное на камеру. В 3 сезоне расследует парк «Золотое яблоко» вместе с Иваном и Тринити. Озвучивает Реба Бур.','Фінч','Учасник Клубу винахідників, знімає все підозріле на камеру. У 3 сезоні розслідує парк «Золоте яблуко» разом з Іваном і Трініті. Озвучує Реба Бур.'],
+['delroy','💀','#7a7f8c','Делрой','Друг Тринити и Ники. Во 2 сезоне Воронолицые гонятся за ним по лесу, и он падает в реку. В титрах значится также как Скелет-кид. Озвучивает Седрик Л. Уильямс.','Делрой','Друг Трініті та Ніки. У 2 сезоні Вороноликі женуться за ним лісом, і він падає в річку. У титрах також значиться як Скелет-кід. Озвучує Седрік Л. Вільямс.'],
+['peterson','🏚️','#a9363e','Теодор Петерсон','Жутковатый сосед из дома 910 по Френдли-корт. В конце 1 сезона его арестовывают, во 2 сезоне Тринити допрашивает его в тюрьме и узнаёт, что Воронолицых несколько. В 3 сезоне он возвращается. Озвучивает Армен Тейлор.','Теодор Петерсон','Моторошний сусід із будинку 910 на Френдлі-корт. Наприкінці 1 сезону його заарештовують, у 2 сезоні Трініті допитує його у в’язниці й дізнається, що Вороноликих кілька. У 3 сезоні він повертається. Озвучує Армен Тейлор.'],
+['franklin','👦','#8a7a5a','Франклин Петерсон','Брат Теодора Петерсона. История двух братьев показана во флешбэке в начале 2 сезона (серия «Crowface, Shmoeface»).','Франклін Петерсон','Брат Теодора Петерсона. Історію двох братів показано у флешбеку на початку 2 сезону (серія «Crowface, Shmoeface»).'],
+['bales_m','📻','#5a7f9a','Мистер Бейлс','Отец Тринити (Дональд Бейлс). В 1 сезоне чинит радио, постукивая по нему. Озвучивает Ларри Херрон.','Містер Бейлс','Батько Трініті (Дональд Бейлс). У 1 сезоні лагодить радіо, постукуючи по ньому. Озвучує Ларрі Геррон.'],
+['bales_f','🏡','#a86a8a','Миссис Бейлс','Мама Тринити (Джой Бейлс). Одна из постоянных героев 1 сезона. Озвучивает Ниса Уорд.','Місіс Бейлс','Мама Трініті (Джой Бейлс). Одна з постійних героїв 1 сезону. Озвучує Ніса Ворд.'],
+['kornwell','👮','#3f5f9a','Лесли Корнвелл','Офицер полиции. В 3 сезоне вместе с мэром мешает Финчу и Ивану чинить сломанные аттракционы, что указывает на его связь с культом. Озвучивает Скотт Уайт.','Леслі Корнвелл','Офіцер поліції. У 3 сезоні разом із мером заважає Фінчу й Івану лагодити зіпсовані атракціони, що вказує на його зв’язок із культом. Озвучує Скотт Вайт.'],
+['mayor','🎩','#8f6a3f','Мэр','Мэр Рейвен Брукс, герой из Hello Neighbor 2. Как и Корнвелл, мешает чинить аттракционы, а значит, заодно с культом.','Мер','Мер Рейвен Брукс, герой із Hello Neighbor 2. Як і Корнвелл, заважає лагодити атракціони, а отже, заодно з культом.'],
+['abanante','🏫','#6a9a8a','Директор Абанате','Директор школы. Тринити сравнивает её подпись с письмом Воронолицего из 1 сезона. Озвучивает Мэри Джейн Уэллс.','Директорка Абанате','Директорка школи. Трініті порівнює її підпис із листом Вороноликого з 1 сезону. Озвучує Мері Джейн Веллс.'],
+['kinander','🌲','#4f7a4f','Отто Киндер','Живёт в хижине в лесу. Во 2 сезоне преследует Делроя и Тринити. Озвучивает Стивен Т. Сигл.','Отто Кіндер','Живе в хатині в лісі. У 2 сезоні переслідує Делроя та Трініті. Озвучує Стівен Т. Сіґл.'],
+['quentin','🚐','#7a6aa8','Квентин','Взрослый, который ведёт собственное расследование и ездит на фургоне. Считает, что Тринити слишком опасно участвовать в нём.','Квентін','Дорослий, який веде власне розслідування й їздить на фургоні. Вважає, що Трініті надто небезпечно в ньому брати участь.'],
+['crowface','🐦‍⬛','#2e2e38','Воронолицый','Загадочная фигура с вороньей головой. На деле таких фигур несколько. Связаны с золотыми монетами «Золотое яблоко»: у каждого, кого настигла неудача, была потемневшая монета. Упоминается «Культ вороньей удачи».','Вороноликий','Загадкова постать із вороною головою. Насправді таких постатей кілька. Пов’язані із золотими монетами «Золоте яблуко»: у кожного, кого спіткала невдача, була потемніла монета. Згадується «Культ вороньої удачі».'],
+['guest','🪶','#5a3a4a','Гость','Существо, похожее на ворону. В серии «Dark Echoes» гонится за Ники и Тринити по дому Петерсона. Озвучивает Тодд Хаберкорн.','Гість','Істота, схожа на ворону. У серії «Dark Echoes» женеться за Ніки й Трініті по будинку Петерсона. Озвучує Тодд Габеркорн.'],
+['ravengod','🦅','#7a2f3a','Гигантский вороний бог','Значится в списке персонажей сериала. По сообщениям фанатов, в анонсе финала показали гигантскую ворону, названную «Ангелом спасения».','Гігантський вороний бог','Значиться в списку персонажів серіалу. За повідомленнями фанатів, в анонсі фіналу показали гігантську ворону, названу «Ангелом порятунку».']
+];
+const EN_CH={
+trinity:["Trinity Bales","The new girl in town: the Bales family moves in across from Mr. Peterson. The series’ lead, she drives the investigation and follows the Crowfaces’ trail ever harder. Voiced by Kimberly Woods."],
+nicky:["Nicky Roth","Obsessed with the secrets of Peterson’s basement, he is the first to pull Trinity into the investigation. In season 2 he deals with the aftermath of what he went through. Voiced by Kieran Walton."],
+maritza:["Maritza Esposito","Inventors Club member and Enzo’s sister. In season 2 a Crowface drags her into the tunnels under the school. Voiced by Luci Christian."],
+enzo:["Enzo Esposito","Inventors Club member and Maritza’s brother. Also credited as Ninja Kid. Voiced by Giselle Fernandez."],
+ivan:["Ivan Torre","Inventors Club member and tech fan: he has a drone in season 2. In season 3 he investigates Golden Apple park with Finch and Trinity. Voiced by Todd Haberkorn."],
+finch:["Finch","Inventors Club member who photographs everything suspicious. In season 3 he investigates Golden Apple park with Ivan and Trinity. Voiced by Reba Buhr."],
+delroy:["Delroy","A friend of Trinity and Nicky. In season 2 Crowfaces chase him through the woods and he falls into a river. Also credited as Skeleton Kid. Voiced by Cedric L. Williams."],
+peterson:["Theodore Peterson","The creepy neighbor from 910 Friendly Court. Arrested at the end of season 1; in season 2 Trinity questions him in jail and learns there are several Crowfaces. He returns in season 3. Voiced by Armen Taylor."],
+franklin:["Franklin Peterson","Theodore Peterson’s brother. The brothers’ story is shown in a flashback at the start of season 2 (“Crowface, Shmoeface”)."],
+bales_m:["Mr. Bales","Trinity’s father (Donald Bales). In season 1 he fixes the radio by tapping it. Voiced by Larry Herron."],
+bales_f:["Mrs. Bales","Trinity’s mother (Joy Bales). A recurring character in season 1. Voiced by Nisa Ward."],
+kornwell:["Leslie Kornwell","A police officer. In season 3 he and the Mayor get in the way of Finch and Ivan repairing the sabotaged rides, which points to ties with the cult. Voiced by Scott Whyte."],
+mayor:["The Mayor","Mayor of Raven Brooks, a character from Hello Neighbor 2. Like Kornwell he interferes with the ride repairs, which suggests he is in with the cult."],
+abanante:["Principal Abanante","The school principal. Trinity compares her signature to the Crowface letter from season 1. Voiced by Mary Jane Wells."],
+kinander:["Otto Kinander","Lives in a cabin in the woods. In season 2 he chases Delroy and Trinity. Voiced by Steven T. Seagle."],
+quentin:["Quentin","An adult running his own investigation, who drives a van. He thinks it is too dangerous for Trinity to take part."],
+crowface:["Crowface","A mysterious figure with a crow’s head. There are actually several of them. Linked to the golden “Golden Apple” coins: everyone struck by bad luck had a darkened coin. The “Raven Luck Cult” is mentioned."],
+guest:["The Guest","A crow-like creature. In “Dark Echoes” it chases Nicky and Trinity through Peterson’s house. Voiced by Todd Haberkorn."],
+ravengod:["Giant Raven God","Listed among the series’ characters. According to fans, the finale teaser showed a giant crow called the “Angel of Salvation”."]};
+const VA={trinity:'Kimberly Woods',nicky:'Kieran Walton',maritza:'Luci Christian',enzo:'Giselle Fernandez',ivan:'Todd Haberkorn',finch:'Reba Buhr',delroy:'Cedric L. Williams',peterson:'Armen Taylor',bales_m:'Larry Herron',bales_f:'Nisa Ward',kornwell:'Scott Whyte',abanante:'Mary Jane Wells',kinander:'Steven T. Seagle',guest:'Todd Haberkorn'};
+CH.forEach((c,i)=>SEED.splice(i,0,{id:'c_'+c[0],cat:'chars',ico:c[1],col:c[2],ru:[c[3],c[4]],ua:[c[5],c[6]],en:EN_CH[c[0]],info:VA[c[0]]?[['voice',VA[c[0]]]]:[]}));
+
+/* ===== СЮЖЕТ: серии [название, дата, RU, UA] ===== */
+const PLOT=[
+{ru:'Тринити переезжает в Рейвен Брукс и понимает, что живёт напротив жутковатого Мистера Петерсона. Вместе с Ники и Клубом изобретателей она устраивает скрытные вылазки, чтобы выяснить, что спрятано в подвале его дома. Сезон заканчивается арестом Петерсона. 6 серий, 11 декабря 2022 — 28 октября 2023.',
+ ua:'Трініті переїжджає в Рейвен Брукс і розуміє, що живе навпроти моторошного Містера Петерсона. Разом із Ніки та Клубом винахідників вона влаштовує скритні вилазки, щоб з’ясувати, що сховано в підвалі його будинку. Сезон закінчується арештом Петерсона. 6 серій, 11 грудня 2022 — 28 жовтня 2023.',
+ eps:[['New Neighbors','11.12.2022','Тринити переезжает в городок и понимает, что сосед что-то скрывает. Она объединяется с Ники и Клубом изобретателей.','Трініті переїжджає в містечко й розуміє, що сусід щось приховує. Вона об’єднується з Ніки та Клубом винахідників.'],
+ ['The Gang Is Alright','18.12.2022','Тринити и Ники собирают команду, чтобы расследовать Мистера Петерсона, который, конечно, никакой не убийца.','Трініті та Ніки збирають команду, щоб розслідувати Містера Петерсона, який, звісно, ніякий не вбивця.'],
+ ['The Pieces','07.10.2023','Команда делится находками о том, где может быть Мистер Петерсон.','Команда ділиться знахідками про те, де може бути Містер Петерсон.'],
+ ['Is It Kidnapping?','14.10.2023','Ребята собираются у Тринити, чтобы проникнуть в дом Петерсона, но план рассыпается: миссис Бейлс не пускает Ники к дочери, а друзья один за другим выходят из игры. Ники в одиночку лезет за красным ключом и попадает в руки Петерсона.','Хлопці збираються в Трініті, щоб проникнути в будинок Петерсона, але план руйнується: місіс Бейлс не пускає Ніки до доньки, а друзі один за одним виходять із гри. Ніки сам лізе по червоний ключ і потрапляє в руки Петерсона.'],
+ ['No More Nicky','21.10.2023','Ники пропал. Корнвелл выходит из дома Петерсона с мешком золотых монет: Петерсон подкупил его. Через несколько недель Петерсон приходит к Бейлсам с печеньем, а Энцо тем временем пробирается в его дом, слышит плач мальчика и находит красный ключ. Ники жив.','Ніки зник. Корнвелл виходить із будинку Петерсона з мішком золотих монет: Петерсон підкупив його. За кілька тижнів Петерсон приходить до Бейлсів із печивом, а Енцо тим часом пробирається до його будинку, чує плач хлопчика й знаходить червоний ключ. Ніки живий.'],
+ ['Search & Rescue','28.10.2023','Петерсона арестовывают, но он продолжает бормотать «Где он?». Ники вроде бы в безопасности, и всё выглядит как раньше.','Петерсона заарештовують, але він далі бурмоче «Де він?». Ніки наче в безпеці, і все виглядає як раніше.']]},
+{ru:'После ареста Петерсона Тринити и друзья раскрывают заговор: золотые монеты приносят несчастья, весь город странно полагается на ворон, а за детьми следит человек с вороньей головой. 7 серий, октябрь — ноябрь 2024.',
+ ua:'Після арешту Петерсона Трініті та друзі розкривають змову: золоті монети приносять нещастя, усе місто дивно покладається на ворон, а за дітьми стежить людина з вороною головою. 7 серій, жовтень — листопад 2024.',
+ eps:[['Crowface, Shmoeface','10.10.2024','Флешбэк о братьях Петерсон и о том, как Ники справляется с травмой.','Флешбек про братів Петерсон і про те, як Ніки справляється з травмою.'],
+ ['Coin Flip','10.10.2024','Неудачи преследуют Тринити и Клуб, и команда начинает понимать, что делают монеты.','Невдачі переслідують Трініті та Клуб, і команда починає розуміти, що роблять монети.'],
+ ['Dark Echoes','17.10.2024','Тринити и Ники возвращаются в дом Петерсона, где за ними гонится Гость.','Трініті та Ніки повертаються в будинок Петерсона, де за ними женеться Гість.'],
+ ['What Do That Clue Do?','25.10.2024','Команда выясняет, кто такой Воронолицый, а Ники уверяет, что с ним всё в порядке.','Команда з’ясовує, хто такий Вороноликий, а Ніки запевняє, що з ним усе гаразд.'],
+ ['Deal With The Devil','31.10.2024','Тринити искушает сделка с дьяволом, а команда делает жуткое открытие о Воронолицем.','Трініті спокушає угода з дияволом, а команда робить моторошне відкриття про Вороноликого.'],
+ ['Secret Neighbor?','07.11.2024','Тринити подозревает предателя в своих рядах и устраивает ловушку.','Трініті підозрює зрадника у своїх лавах і влаштовує пастку.'],
+ ['Say Goodbye','10.11.2024','Предатель найден, Ники пропал, а у Тринити не остаётся никого, кому можно доверять. Довериться ли дьяволу?','Зрадника знайдено, Ніки зник, а в Трініті не лишається нікого, кому можна довіряти. Чи довіритися дияволові?']]},
+{ru:'Новый сезон из 5 серий (17 октября — 12 декабря 2026). Действие разворачивается вокруг парка «Золотое яблоко», Петерсон возвращается, а планы культа подходят к кульминации.',
+ ua:'Новий сезон із 5 серій (17 жовтня — 12 грудня 2026). Дія розгортається навколо парку «Золоте яблуко», Петерсон повертається, а плани культу наближаються до кульмінації.',
+ eps:[['Hello Engineer','17.10.2026','Торжественное открытие парка «Золотое яблоко»: что-то готовится, и Тринити, Финч и Иван идут разбираться.','Урочисте відкриття парку «Золоте яблуко»: щось готується, і Трініті, Фінч та Іван ідуть розбиратися.'],
+ ['No More Mercy','31.10.2026','Команда снова собирается, а по парку за ними следит знакомое лицо.','Команда знову збирається, а парком за ними стежить знайоме обличчя.'],
+ ['Safe and Sound','14.11.2026','Парк разваливается, ребята гонятся за Петерсоном и оказываются в туннелях под городом.','Парк розвалюється, хлопці женуться за Петерсоном і опиняються в тунелях під містом.'],
+ ['Be Our Guest','28.11.2026','',''],
+ ['What Raven Brooks Buried','12.12.2026','Финал сериала.','Фінал серіалу.']]}
+];
+
+const add=(cat,id,ico,col,ru,ua,en)=>SEED.push({id,cat,ico,col,ru,ua,en});
+/* ===== МЕСТА ===== */
+add('places','p_house','🏚️','#a9363e',['910 Friendly Court','Дом Теодора Петерсона. Именно в его подвале, по мнению ребят, что-то скрывают. Во 2 сезоне Тринити и Ники возвращаются сюда в серии «Dark Echoes», и по дому за ними гонится Гость.'],['910 Friendly Court','Будинок Теодора Петерсона. Саме в його підвалі, на думку хлопців, щось ховають. У 2 сезоні Трініті та Ніки повертаються сюди в серії «Dark Echoes», і по будинку за ними женеться Гість.'],['910 Friendly Court',"Theodore Peterson’s house. The kids believe something is hidden in its basement. In season 2 Trinity and Nicky return in “Dark Echoes”, and the Guest chases them through the house."]);
+add('places','p_school','🏫','#4f7ba8',['Средняя школа Рейвен Брукс','Здесь кабинет директора Абанате, а под школой находятся туннели: во 2 сезоне Воронолицый утаскивает туда Маритзу.'],['Середня школа Рейвен Брукс','Тут кабінет директорки Абанате, а під школою є тунелі: у 2 сезоні Вороноликий затягує туди Марітцу.'],['Raven Brooks Middle School',"Home to Principal Abanante’s office, with tunnels beneath it: in season 2 a Crowface drags Maritza down there."]);
+add('places','p_police','👮','#3f5f9a',['Полицейский участок и тюрьма','Здесь держат арестованного Петерсона. Тринити тайком пробирается к нему, когда из-за упавшего в провода дрона пропадает электричество.'],['Поліційна дільниця та в’язниця','Тут тримають заарештованого Петерсона. Трініті крадькома пробирається до нього, коли через дрон, що потрапив у дроти, зникає електрика.'],['Police station and jail',"Where the arrested Peterson is held. Trinity sneaks in to see him when a drone hits the power lines and the electricity goes out."]);
+add('places','p_park','🎡','#c9703a',['Парк «Золотое яблоко»','Парк аттракционов. В 3 сезоне его торжественно открывают заново, но что-то идёт не так: аттракционы выходят из строя, а ребята расследуют происходящее.'],['Парк «Золоте яблуко»','Парк атракціонів. У 3 сезоні його урочисто відкривають знову, але щось іде не так: атракціони виходять з ладу, а хлопці розслідують те, що відбувається.'],['Golden Apple Amusement Park',"An amusement park. In season 3 it gets a grand re-opening, but something goes wrong: rides fail while the kids investigate."]);
+add('places','p_tunnels','🕳️','#3a2c33',['Туннели под городом','В серии «Safe and Sound» ребята гонятся за Петерсоном и попадают в туннели, где им кажется, что они оказались в знакомом месте.'],['Тунелі під містом','У серії «Safe and Sound» хлопці женуться за Петерсоном і потрапляють у тунелі, де їм здається, що вони опинилися в знайомому місці.'],['Tunnels under the town',"In “Safe and Sound” the gang chases Peterson into the tunnels and ends up somewhere that feels familiar."]);
+add('places','p_cabin','🌲','#4f7a4f',['Дом Отто Киндера','Дом Отто с множеством статуй животных, где летают вороны.'],['Будинок Отто Кіндера','Будинок Отто з безліччю статуй тварин, де літають ворони.'],["Otto Kinander’s house","Otto’s house full of animal statues, with crows flying inside."]);
+add('places','p_club','🔧','#c08a3e',['Офис Клуба изобретателей','Место встреч Клуба изобретателей. Здесь начинается флешбэк 2 сезона: в офис входят Франклин и Теодор Петерсон.'],['Офіс Клубу винахідників','Місце зустрічей Клубу винахідників. Тут починається флешбек 2 сезону: в офіс заходять Франклін і Теодор Петерсон.'],['Inventors Club office',"The Inventors Club’s meeting place. The season 2 flashback begins here as Franklin and Theodore Peterson walk in."]);
+add('places','p_fear','😱','#7a2f3a',['Комната страха','Во 2 сезоне, в серии «Say Goodbye», здесь запирают Тринити.'],['Кімната страху','У 2 сезоні, в серії «Say Goodbye», тут замикають Трініті.'],['The Fear Room',"In season 2, in “Say Goodbye”, Trinity is locked in here."]);
+
+add('places','p_cemetery','🪦','#5a5a6a',['Кладбище Рейвен Брукс','Кладбище, где Тринити видит свежую могилу с надгробием, украшенным вороной и знаком золотой монеты.'],['Цвинтар Рейвен Брукс','Цвинтар, де Трініті бачить свіжу могилу з надгробком, прикрашеним вороною та знаком золотої монети.'],['Raven Brooks cemetery',"The cemetery where Trinity sees a fresh grave with a tombstone showing a crow and a golden coin symbol."]);
+add('places','p_hall','🏛️','#8a7a5a',['Ратуша','Здание на площади: на её лестнице в воспоминании Маритзы двое мужчин ломают ноги.'],['Ратуша','Будівля на площі: на її сходах у спогаді Марітци двоє чоловіків ламають ноги.'],['Town Hall',"On its steps, in Maritza’s memory, two men break their legs."]);
+add('places','p_station','🌩️','#6a5a8a',['Метеостанция','Заброшенная станция, где во флешбэке 2 сезона Франклин падает в пропасть.'],['Метеостанція','Занедбана станція, де у флешбеку 2 сезону Франклін падає в прірву.'],['Weather station',"The abandoned station where, in the season 2 flashback, Franklin falls into a chasm."]);
+add('places','p_bales','🏡','#a86a8a',['Дом семьи Бейлс','Дом Тринити напротив Петерсона. Во 2 сезоне он горит.'],['Будинок родини Бейлс','Будинок Трініті навпроти Петерсона. У 2 сезоні він горить.'],['The Bales house',"Trinity’s home across from Peterson. It catches fire in season 2."]);
+add('places','p_nicky','🏠','#4f7ba8',['909 Friendly Court','Дом семьи Ники рядом с домом Петерсона.'],['909 Friendly Court','Будинок родини Ніки поруч із будинком Петерсона.'],['909 Friendly Court',"Nicky’s family home, next to Peterson’s house."]);
+add('places','p_forest','🌳','#3f6a3f',['Лес Рейвен Брукс','Лес, где Тринити убегает от Петерсона и гонится за Воронолицым.'],['Ліс Рейвен Брукс','Ліс, де Трініті тікає від Петерсона й женеться за Вороноликим.'],['Raven Brooks forest',"The forest where Trinity flees Peterson and chases Crowface."]);
+add('places','p_hardware','🔨','#9a6a3a',['Хозяйственный магазин','Здесь Петерсон покупает капкан, а Тринити видит мужчину на полу.'],['Господарський магазин','Тут Петерсон купує капкан, а Трініті бачить чоловіка на підлозі.'],['Hardware store',"Where Peterson buys a bear trap and Trinity sees a man lying on the floor."]);
+/* ===== ЛОР ===== */
+add('lore','l_coins','🪙','#a8892f',['Золотые монеты «Золотое яблоко»','Во 2 сезоне выясняется: у каждого, кого настигла неудача, была потемневшая монета. Петерсон говорит, что цель Воронолицых в том, чтобы одним жилось лучше за счёт неудач других.'],['Золоті монети «Золоте яблуко»','У 2 сезоні з’ясовується: у кожного, кого спіткала невдача, була потемніла монета. Петерсон каже, що мета Вороноликих у тому, щоб одним жилося краще коштом невдач інших.'],['Golden Apple coins',"Season 2 reveals that everyone struck by bad luck held a darkened coin. Peterson says the Crowfaces want some lives to get better by making others worse."]);
+add('lore','l_cult','🐦‍⬛','#2e2e38',['Культ вороньей удачи','В анонсе 3 сезона говорится о конечном плане Культа вороньей удачи (Raven Luck Cult). Поведение мэра и офицера Корнвелла намекает, что у культа есть союзники в городе.'],['Культ вороньої удачі','В анонсі 3 сезону йдеться про кінцевий план Культу вороньої удачі (Raven Luck Cult). Поведінка мера й офіцера Корнвелла натякає, що в культу є союзники в місті.'],['The Raven Luck Cult',"The season 3 announcement mentions the cult’s ultimate plot. The Mayor’s and Officer Kornwell’s behavior hints that the cult has allies in town."]);
+add('lore','l_club','🧪','#c08a3e',['Клуб изобретателей','Он же «Отряд спасения» (Rescue Squad): Ники и его не слишком смелые друзья, к которым присоединяется Тринити, ради тайных вылазок к дому Петерсона.'],['Клуб винахідників','Він же «Загін порятунку» (Rescue Squad): Ніки та його не надто сміливі друзі, до яких приєднується Трініті, заради таємних вилазок до будинку Петерсона.'],['Inventors Club',"Also called the Rescue Squad: Nicky and his less courageous friends, joined by Trinity, on stealth missions to Peterson’s house."]);
+add('lore','l_games','🎮','#5a7f9a',['Связь с играми','Сериал пересекается с событиями игр Hello Neighbor. 1 серия впервые вышла внутри Hello Neighbor 2 (патч 9), а мэр и Отто пришли в сериал из Hello Neighbor 2.'],['Зв’язок з іграми','Серіал перетинається з подіями ігор Hello Neighbor. 1 серія вперше вийшла всередині Hello Neighbor 2 (патч 9), а мер і Отто прийшли в серіал із Hello Neighbor 2.'],['Ties to the games',"The series overlaps with the Hello Neighbor games. Episode 1 premiered inside Hello Neighbor 2 (patch 9), and the Mayor and Otto come from Hello Neighbor 2."]);
+/* ===== ТЕОРИИ ===== */
+add('theo','t_where','❓','#6a5a8a',['Кого ищет Петерсон?','В финале 1 сезона арестованный Петерсон бормочет «Где он?». Фанаты предполагают, что речь о брате Франклине: во 2 сезоне как раз показывают историю двух братьев.'],['Кого шукає Петерсон?','У фіналі 1 сезону заарештований Петерсон бурмоче «Де він?». Фанати припускають, що йдеться про брата Франкліна: у 2 сезоні якраз показують історію двох братів.'],['Who is Peterson looking for?',"In the season 1 finale the arrested Peterson mutters “Where is he?”. Fans guess it is his brother Franklin, since season 2 tells the brothers’ story."]);
+add('theo','t_angel','🦅','#7a2f3a',['Кто такой Ангел спасения?','В анонсе финала показали гигантскую ворону. Одна из версий: именно ей поклоняется культ, а потемневшие монеты нужны, чтобы кормить её чужим невезением.'],['Хто такий Ангел порятунку?','В анонсі фіналу показали гігантську ворону. Одна з версій: саме їй поклоняється культ, а потемнілі монети потрібні, щоб годувати її чужим невезінням.'],['Who is the Angel of Salvation?',"The finale teaser showed a giant crow. One idea: it is what the cult worships, and the darkened coins feed it with other people’s bad luck."]);
+add('theo','t_town','🏙️','#4f7ba8',['Сколько людей в городе в культе?','Мэр и офицер Корнвелл, судя по всему, на стороне культа. Петерсон говорил, что у многих горожан есть свои секреты, и фанаты думают, что союзников культа гораздо больше.'],['Скільки людей у місті в культі?','Мер і офіцер Корнвелл, судячи з усього, на боці культу. Петерсон казав, що у багатьох містян є свої секрети, і фанати думають, що союзників культу набагато більше.'],['How many townspeople are in the cult?',"The Mayor and Officer Kornwell appear to side with the cult. Peterson said many townspeople have secrets, so fans think there are many more allies."]);
+
+/* ===== СЕЗОНЫ / СЕРИИ ===== */
+const PLOT_EN=[
+ {sum:"Trinity moves to Raven Brooks and realizes she lives across from the creepy Mr. Peterson. With Nicky and the Inventors Club she runs stealth missions to find out what is hidden in his basement. The season ends with Peterson’s arrest. 6 episodes, Dec 11, 2022 – Oct 28, 2023.",
+  eps:["Trinity moves to town and realizes her neighbor is hiding something. She teams up with Nicky and the Inventors Club.","Trinity and Nicky gather the gang to investigate Mr. Peterson, who is definitely not a killer.","The gang shares its findings on where Mr. Peterson might be.","The gang falls apart before it can break into Peterson’s house: Mrs. Bales bans Nicky from visiting, friends drop out one by one, and Nicky goes for the red key alone and is caught by Peterson.","Nicky is gone. Officer Kornwell leaves Peterson’s house with a sack of golden coins: Peterson bribed him. Weeks later Peterson visits the Bales family with cookies while Enzo sneaks into his house, hears a boy crying and finds the red key. Nicky is alive.","Peterson is arrested but keeps muttering “Where is he?”. Nicky seems safe and everything looks back to normal."]},
+ {sum:"After Peterson’s arrest, Trinity and her friends uncover a conspiracy: golden coins that cause accidents, a town oddly reliant on crows, and a crow-faced figure watching their every step. 7 episodes, Oct–Nov 2024.",
+  eps:["A flashback to the Peterson brothers and how Nicky deals with his trauma.","Misfortune follows Trinity and the Club, and the gang starts to piece together what the coins do.","Trinity and Nicky return to Peterson’s house, where the Guest chases them.","The gang investigates who Crowface is while Nicky insists he is fine.","Trinity is tempted by a deal with the devil while the gang makes a terrifying discovery about Crowface.","Trinity suspects a traitor in the group and springs a trap.","A traitor has been found, Nicky is gone, and Trinity has no one left to trust. Does she trust the Devil?"]},
+ {sum:"A new 5-episode season (Oct 17 – Dec 12, 2026). The story centers on Golden Apple park, Peterson returns, and the cult’s plan nears its climax.",
+  eps:["Golden Apple park’s grand re-opening: something is about to happen, and Trinity, Finch and Ivan go to investigate.","The group reconnects while a familiar face stalks them through the park.","The park falls apart and the gang chases Peterson into the tunnels under town.","","The series finale."]}];
+PLOT.forEach((x,i)=>{x.en=PLOT_EN[i].sum;x.eps.forEach((e,k)=>e[4]=PLOT_EN[i].eps[k])});
+const PX=[
+ {aired:'11.12.2022 – 28.10.2023',ev:{ru:['Тринити знакомится с Ники и Клубом изобретателей','Команда следит за Петерсоном и ищет, что он прячет','Петерсона арестовывают, но он продолжает искать «его»'],ua:['Трініті знайомиться з Ніки та Клубом винахідників','Команда стежить за Петерсоном і шукає, що він ховає','Петерсона заарештовують, але він далі шукає «його»'],en:['Trinity meets Nicky and the Inventors Club','The gang tails Peterson to find what he hides','Peterson is arrested but keeps searching for “him”']}},
+ {aired:'10.10.2024 – 10.11.2024',ev:{ru:['Флешбэк о братьях Петерсон','Золотые монеты связаны с невезением','Выясняется, что Воронолицых несколько','Тринити запирают в Комнате страха'],ua:['Флешбек про братів Петерсон','Золоті монети пов’язані з невезінням','З’ясовується, що Вороноликих кілька','Трініті замикають у Кімнаті страху'],en:['A flashback to the Peterson brothers','Golden coins are tied to bad luck','There turn out to be several Crowfaces','Trinity is locked in the Fear Room']}},
+ {aired:'17.10.2026 – 12.12.2026',ev:{ru:['Торжественное открытие парка «Золотое яблоко»','Петерсон возвращается','Погоня приводит в туннели под городом','Финал выходит 12 декабря'],ua:['Урочисте відкриття парку «Золоте яблуко»','Петерсон повертається','Погоня приводить у тунелі під містом','Фінал виходить 12 грудня'],en:['Golden Apple park’s grand re-opening','Peterson returns','A chase leads into the tunnels under town','The finale arrives on December 12']}}];
+PLOT.forEach((s,si)=>s.eps.forEach((e,ei)=>{
+ const n=e[0]==='Серия 5'?{ru:'Серия 5',ua:'Серія 5',en:'Episode 5'}:null;
+ SEED.push({id:'ep_s'+(si+1)+'e'+(ei+1),cat:'eps',ico:'🎬',col:'#3a2c33',
+  ru:[n?n.ru:e[0],e[2]||I18N.ru.noDesc],ua:[n?n.ua:e[0],e[3]||I18N.ua.noDesc],en:[n?n.en:e[0],e[4]||I18N.en.noDesc],
+  info:[['season',si+1],['epNo',ei+1],['aired',e[1]||'—']]});
+}));
+
+/* ===== ФАКТЫ И КВИЗ ===== */
+const FACTS=[
+ {ru:'Сериал создали сценаристы студии Man of Action, которые писали «Бена 10».',ua:'Серіал створили сценаристи студії Man of Action, які писали «Бена 10».',en:'The series was created by the Man of Action writers, who also wrote Ben 10.'},
+ {ru:'Всего 18 серий: 6 в первом сезоне, 7 во втором и 5 в третьем.',ua:'Усього 18 серій: 6 у першому сезоні, 7 у другому й 5 у третьому.',en:'There are 18 episodes in total: 6 in season 1, 7 in season 2 and 5 in season 3.'},
+ {ru:'Первая серия впервые вышла прямо внутри игры Hello Neighbor 2 (патч 9).',ua:'Перша серія вперше вийшла просто всередині гри Hello Neighbor 2 (патч 9).',en:'Episode 1 premiered right inside the game Hello Neighbor 2 (patch 9).'},
+ {ru:'Самая длинная серия 1 сезона — «Search & Rescue» (14:38).',ua:'Найдовша серія 1 сезону — «Search & Rescue» (14:38).',en:'The longest season 1 episode is “Search & Rescue” (14:38).'},
+ {ru:'Финал 1 сезона раньше назывался «910 Friendly Court, Raven Brooks».',ua:'Фінал 1 сезону раніше називався «910 Friendly Court, Raven Brooks».',en:'The season 1 finale was formerly titled “910 Friendly Court, Raven Brooks”.'},
+ {ru:'Во 2 сезоне серий стало 7 вместо анонсированных 6.',ua:'У 2 сезоні серій стало 7 замість анонсованих 6.',en:'Season 2 ended up with 7 episodes instead of the announced 6.'},
+ {ru:'Заставку «Raven Brooks» исполнила группа Random Encounters.',ua:'Заставку «Raven Brooks» виконав гурт Random Encounters.',en:'The opening theme “Raven Brooks” is by Random Encounters.'},
+ {ru:'Мэр и Отто пришли в сериал из игры Hello Neighbor 2.',ua:'Мер і Отто прийшли в серіал із гри Hello Neighbor 2.',en:'The Mayor and Otto come to the series from Hello Neighbor 2.'}];
+const QUIZ=[
+ {q:{ru:'Кто создал сериал?',ua:'Хто створив серіал?',en:'Who created the series?'},o:['Man of Action','Pixar','Warner Bros. Animation','Cartoon Network Studios'],a:0},
+ {q:{ru:'Сколько всего серий в сериале?',ua:'Скільки всього серій у серіалі?',en:'How many episodes are there in total?'},o:['13','18','20','24'],a:1},
+ {q:{ru:'Какая серия раньше называлась «910 Friendly Court, Raven Brooks»?',ua:'Яка серія раніше називалася «910 Friendly Court, Raven Brooks»?',en:'Which episode was formerly titled “910 Friendly Court, Raven Brooks”?'},o:['Search & Rescue','The Pieces','Say Goodbye','Dark Echoes'],a:0},
+ {q:{ru:'Что приносят потемневшие золотые монеты?',ua:'Що приносять потемнілі золоті монети?',en:'What do the darkened golden coins bring?'},o:[{ru:'Невезение',ua:'Невезіння',en:'Bad luck'},{ru:'Богатство',ua:'Багатство',en:'Wealth'},{ru:'Невидимость',ua:'Невидимість',en:'Invisibility'},{ru:'Силу',ua:'Силу',en:'Strength'}],a:0},
+ {q:{ru:'Кто исполнил заставку «Raven Brooks»?',ua:'Хто виконав заставку «Raven Brooks»?',en:'Who performed the opening theme “Raven Brooks”?'},o:['Random Encounters','The Living Tombstone','Miracle of Sound','TryHardNinja'],a:0}];
+
+const LONG={
+c_trinity:{ru:`Тринити Бейлс — главная героиня сериала. Она единственный ребёнок в семье Бейлс, которая переезжает в Рейвен Брукс и селится в доме напротив Теодора Петерсона. У Тринити диабет, и это не раз влияет на сюжет: мама следит за сладким, а во 2 сезоне у героини случается приступ. Озвучивает Тринити Кимберли Вудс.
+
+## Сезон 1
+В первой серии Тринити замечает, как мальчик выбирается с крыши дома соседа. В школе она вступает в Клуб изобретателей и знакомится с Энцо, Маритзой, Иваном и Ники, тем самым мальчиком. На заднем дворе Петерсона она видит могилу, но родители отмахиваются: мол, это могила питомца. Ночью Тринити вместе с Ники пробирается в дом соседа и чудом убегает.
+
+Во второй серии её мучают кошмары: Петерсон является то мясником, то клоуном, а в подвале она видит могилу со своим именем. Тринити почти бросает слежку, тем более что директор Абанате советует её родителям держать Ники подальше. Но утром она всё же идёт за Петерсоном в хозяйственный магазин, где он покупает капкан, и видит в окне неподвижного мужчину и золотую монету, упавшую из его руки. Теперь друзья наконец верят Ники.
+
+В третьей серии, в воспоминании самой Тринити, родители становятся строже, а она на зелёном велосипеде едет за Петерсоном на кладбище. Там она видит свежую могилу с надгробием, на котором ворона и знак золотой монеты, и бросает камень в Петерсона, когда тот замахивается лопатой на офицера Корнвелла. Ей приходится убегать в лес.
+
+В четвёртой серии вся компания собирается у неё в комнате. Родители не разрешают общаться с Ники, и он выдаёт себя за «Барри». Тринити замечает в бинокль красный ключ, но Ники, не дожидаясь плана, лезет за ним один и попадает в плен.
+
+В пятой серии она вызывает полицию, но видит, как офицер выходит из дома Петерсона с мешком монет. Через несколько недель Петерсон приходит к Бейлсам с печеньем, а Тринити спрашивает, зачем он снимал её семью. Пока он отвлечён, Энцо находит в его доме красный ключ и узнаёт, что Ники жив.
+
+В шестой серии Тринити с друзьями проникает в дом, находит Ники и вместе с ним уносит ноги на мини-американских горках. Петерсона арестовывают. Но ночью Тринити находит на кровати записку: потеряешь монету — потеряешь жизнь. Она берёт монету, а за её спиной появляется существо, похожее на ворону. Так она понимает, что Петерсон действовал не один.
+
+## Сезон 2
+Тринити продолжает расследование. В первой серии она с Ники и Делроем гонится по лесу за Воронолицым, на ребят нападают вороны, а в классе клуба у неё случается диабетический приступ. Во второй серии она приходит в себя в школьном медпункте, показывает монету директору Абанате и вместе с друзьями у парка «Золотое яблоко» гадает, кто скрывается под маской: Абанате, Муртаф, Корнвелл или Отто. Вечером дом Бейлсов горит. В «Dark Echoes» она возвращается в дом Петерсона вместе с Ники. В пятой серии она спрашивает Петерсона про книгу, и он пытается её вырвать. В шестой Тринити подозревает в клубе предателя, а в финале сезона Ники пропадает, и ей приходится решать, можно ли довериться дьяволу.
+
+## Сезон 3
+Вместе с Финчем и Иваном Тринити расследует происходящее в парке «Золотое яблоко».`},
+c_nicky:{ru:`Ники Рот — мальчик, первым заподозривший Петерсона. Он живёт в доме 909 по Френдли-корт, рядом с домом соседа, а его родителей зовут Джей и Луэнн Рот. Озвучивает Ники Кирэн Уолтон.
+
+## Сезон 1
+В первой серии Тринити видит, как Ники выбирается с крыши дома Петерсона. Он рассказывает ей о странностях соседа, но остальные члены клуба отмахиваются. Во второй серии Ники в наказание пишет на доске «Мистер Петерсон не убийца», а когда Тринити приносит доказательства, зачёркивает слово «не».
+
+В «The Pieces» его воспоминание уводит в подвал под школой: Ники идёт за Петерсоном по лестнице, видит механизмы и кота Имбира, а потом Делрой хватает его за спину и бежит докладывать директору. В тот же миг кабинет директора взрывается. В четвёртой серии Ники лезет в дом Петерсона за красным ключом, но попадается.
+
+В пятой серии он в плену: Энцо слышит его плач и бесконечные извинения. В шестой Ники появляется в странной маске, глаза у него теперь карие, а после недель заточения он дезориентирован. Он выводит друзей через туннель, но не пускает Тринити в комнату с мёртвыми воронами. После побега кажется, что всё хорошо.
+
+## Сезон 2
+Во 2 сезоне Ники плохо спит, ссорится с Делроем из-за взрыва в школе и хочет бросить расследование. Во «Coin Flip» его поведение резко меняется: он злится, когда Маритза удивляется, почему беды обходят только его, и кричит, что все умрут и никто не в безопасности, а потом разбивает окно. Финч дразнит его «Sick Nick», а родители уводят его из комнаты. В финале сезона Ники пропадает.`},
+c_maritza:{ru:`Маритза Эспозито — участница Клуба изобретателей, сестра Энцо. Её родителей зовут Мигель и миссис Эспозито. Озвучивает Маритзу Луси Кристиан.
+
+## Сезон 1
+Маритза резко и язвительно комментирует происходящее. В «The Pieces» она вспоминает, как ждала врача и увидела из окна двух мужчин, которые один за другим сломали ноги на лестнице ратуши. Рядом лежала золотая монета, и её подобрал Петерсон. По её мнению, он устроил ловушку. Маритза ворчит, что Энцо постоянно перебивает рассказ.
+
+В четвёртой серии она называет план слежки «скучным» и уходит. В шестой Маритза идёт в дом Петерсона вместе со всеми, находит бейсбольную биту, но в одной из комнат попадает в капкан и получает травму. Тринити и Ники находят её и ведут дальше.
+
+## Сезон 2
+Во «Coin Flip» Маритза рассказывает, что её родителей наказал офицер Корнвелл за то, что они кормили белок, а у неё в сумке нашли золотую монету. Она первой спрашивает вслух, почему беды случаются со всеми, кроме Ники. Позже, по более ранним данным, Воронолицый утаскивает её в туннели под школой.`},
+c_enzo:{ru:`Энцо Эспозито — участник Клуба изобретателей, брат Маритзы. В титрах значится также как Ниндзя-кид. Озвучивает его Гизель Фернандес.
+
+## Сезон 1
+В четвёртой серии Энцо хочет, чтобы в плане участвовали все. Он пробует безсахарные кексы Тринити и, пытаясь ей понравиться, говорит, что они вкусные. В «The Pieces» его воспоминание уводит в дом Отто Киндера: Энцо пробирается мимо статуй животных, видит Отто с живой лисой в руках и роняет шкаф. Отто берёт биту, в доме летают вороны, а потом появляется Петерсон и оглушает Отто.
+
+Пятая серия называется «No More Nicky», и Энцо в ней доказывает, что он смелый: пока Бейлсы пьют кофе с Петерсоном, он пробирается в его дом, слышит плач Ники и после долгих поисков находит красный ключ. Петерсон бросается за ним, но Энцо убегает к Тринити и сообщает, что Ники жив. В шестой серии Тринити приходит к дому с красным ключом, который украл Энцо.
+
+## Сезон 2
+Во «Coin Flip» Энцо нервничает у парка, вздрагивает при упоминании Отто и предполагает, что под маской Воронолицего может быть Корнвелл. После пожара у дома Бейлсов он замечает на земле золотую монету.`},
+c_ivan:{ru:`Иван Торре — участник Клуба изобретателей, любитель техники. Озвучивает его Тодд Хаберкорн.
+
+## Сезон 1
+Иван говорит в основном мало. В «The Pieces» он единственный, кто не рассказывает своё воспоминание. В четвёртой серии он отдаёт рацию Маритзе и уходит домой. В шестой Иван вместе с Энцо идёт в дом Петерсона: он попадает под ток, прикоснувшись к металлическим прутьям, но разбирается в механизме и открывает проход. Когда Петерсон приближается к шкафу, где прячутся Тринити и Ники, Иван кричит и отвлекает его. На кадрах побега видно кровь на его очках.
+
+## Сезон 2
+Во «Coin Flip» Иван рассказывает, как мистер Муртаф вызвал его в класс опустить крышку пускового устройства для консервных банок. Директор Абанате открыла дверь, чтобы проверить дым, и получила травму. Муртаф счёл это ловушкой, и Иван чувствует, что вину хотят свалить на Ники. Подозревая в Воронолицем самого Муртафа, он делится этим с друзьями.
+
+## Сезон 3
+Вместе с Финчем и Тринити Иван идёт расследовать парк «Золотое яблоко» и пытается починить сломанные аттракционы.`},
+c_finch:{ru:`Финч — школьник из Клуба изобретателей, который снимает всё подозрительное на камеру. Озвучивает его Реба Бур.
+
+## Сезон 2
+Впервые Финч заметно появляется во «Coin Flip». В школьном коридоре он говорит Тринити, что все её друзья куда-то пропали, и показывает на Ники, которого называет «Sick Nick». Когда Ники в ярости разбивает окно, Финч фотографирует это.
+
+## Сезон 3
+Во 3 сезоне Финч вместе с Иваном и Тринити расследует парк «Золотое яблоко» и пытается чинить сломанные аттракционы, которым, как показано, мешают мэр и офицер Корнвелл.`},
+c_delroy:{ru:`Делрой — друг Тринити и Ники, не состоящий в Клубе изобретателей (на это указывает Маритза). Озвучивает его Седрик Л. Уильямс, который также играет Скелета-кида и юного мэра.
+
+## Сезон 1
+В «The Pieces» Делрой касается спины Ники в подвале школы, убегает докладывать директору Абанате, а когда они приходят к кабинету, тот взрывается. В титрах первой и второй серий Делрой указан, хотя в самих сериях он не появляется и не говорит.
+
+## Сезон 2
+В «Crowface, Shmoeface» Тринити зовёт Делроя к парку, чтобы он помог убедить Ники. Они с Ники сразу ссорятся из-за взрыва в школьном подвале, но потом вместе гонятся за Воронолицым по лесу, где на них нападают вороны. Во «Coin Flip» его тётя сообщает, что собака Делроя по кличке Dog сорвалась с цепи и была найдена мёртвой. Тело унёс Отто, и Делрой подозревает его. Позже, по ранее найденным данным, Воронолицые гонятся за Делроем по лесу и он падает в реку.`},
+c_peterson:{ru:`Теодор Петерсон — главный антагонист 1 сезона, жутковатый сосед из дома 910 по Френдли-корт. Озвучивает его Армен Тейлор.
+
+## Сезон 1
+Петерсон следит за детьми, фотографирует счастливые семьи, устанавливает ловушки и усиливает замки на двери подвала: к красному замку добавляются синий и жёлтый. Он покупает в хозяйственном магазине капкан, подбирает золотые монеты, оставленные рядом с пострадавшими, и оглушает Отто Киндера. Офицера Корнвелла он подкупает мешком монет. Позже его дом разрастается и принимает вид, знакомый по играм.
+
+В шестой серии дети проникают в дом, и Петерсон их ловит, но в итоге его арестовывает полиция. Он бормочет «Где он?» и оглядывается на Тринити, когда его увозят.
+
+## Сезон 2
+Начало 2 сезона показывает флешбэк: юный Теодор с братом Франклином хочет вступить в Клуб изобретателей, но Абанате ему отказывает, а мэр предлагает пройти «вступительный экзамен» на заброшенной метеостанции. Франклин спасает брата от хулиганов, но падает в пропасть, когда из неё поднимается фиолетовый свет. Теодор остаётся один, а в тюремной камере вспоминает это и срывается. Во «Deal With The Devil» Тринити спрашивает Петерсона о книге, и он пытается её выхватить.
+
+## Сезон 3
+По анонсам, в 3 сезоне Петерсон возвращается.`},
+c_franklin:{ru:`Франклин Петерсон — брат Теодора, смелый защитник. Озвучивает его Лэндон Макдональд.
+
+## Появление
+Франклин появляется во флешбэке в начале 2 сезона («Crowface, Shmoeface»). Он и Теодор приходят в офис Клуба изобретателей на Хэллоуин, но Абанате отказывает Теодору. Мэр предлагает сдать «вступительный экзамен» на метеостанции. Теодор предупреждает, что место населяют призраки, но Франклин смело говорит, что они придут.
+
+Ночью на станции хулиганы устраивают им засаду. Франклин дерётся с ними и велит брату бежать, потом спасает Теодора от удара битой. Когда он отступает, то спотыкается о Лесли и падает в пропасть. Из неё поднимаются фиолетовые огни, ударяет молния, хулиганы разбегаются, а из света появляется тень. Дальнейшая судьба Франклина в источниках неясна.`},
+c_bales_m:{ru:`Мистер Бейлс (Дональд Бейлс) — отец Тринити. Озвучивает его Ларри Херрон.
+
+## Сезон 1
+Он переезжает с семьёй в Рейвен Брукс. В сцене с радио он чинит приёмник, постукивая по нему, но эта сцена не вошла в оригинальную версию первой серии на YouTube. В четвёртой серии мистер Бейлс приносит детям поднос с кексами и разряжает ситуацию, уводя жену из комнаты Тринити. В шестой серии он вместе с женой видит, как Петерсон тащит Тринити к своему дому.
+
+## Сезон 2
+После приступа Тринити он предполагает, что виноват сахар. Позже его дом горит, и мистер Бейлс выходит из дыма, кашляя.`},
+c_bales_f:{ru:`Миссис Бейлс (Джой Бейлс) — мама Тринити. Озвучивает её Ниса Уорд.
+
+## Сезон 1
+Миссис Бейлс строго следит за дочерью. После визита директора Абанате она запрещает Тринити общаться с Ники, называя его «Барри». В четвёртой серии она быстро догадывается, что «Барри», он же «Ларри», на самом деле Ники, и выгоняет его. В пятой серии она приглашает Петерсона в дом, они пьют кофе и едят печенье, и родители даже хотят сфотографироваться с ним. В шестой серии она видит, как Петерсон тащит Тринити.
+
+## Сезон 2
+После приступа дочери она предполагает, что кто-то мог её отравить, и хочет поговорить с семьёй Ники. После пожара в их доме миссис Бейлс подозревает в поджоге друзей Тринити.`},
+c_kornwell:{ru:`Лесли Корнвелл — офицер полиции Рейвен Брукс. Озвучивает его Скотт Уайт.
+
+## Сезон 1
+В «The Pieces» Корнвелл приезжает на кладбище по вызову о вандализме и осматривает местность, а в это время Петерсон готов ударить его лопатой, но Тринити бросает камень. В пятой серии Корнвелл приезжает к дому 910 и выходит с мешком золотых монет, то есть Петерсон его подкупил. В шестой серии Корнвелл и другие офицеры задерживают Петерсона.
+
+## Сезон 2
+Во флешбэке юный Лесли («Астронавт-кид») среди хулиганов преследует братьев Петерсон. Во «Coin Flip» Корнвелл наказывает Мигеля и миссис Эспозито за то, что они кормят белок, а Тринити вспоминает, что он брал взятку. Друзья подозревают его в том, что он Воронолицый.
+
+## Сезон 3
+Вместе с мэром Корнвелл мешает Финчу и Ивану чинить сломанные аттракционы, что указывает на его связь с культом.`},
+c_mayor:{ru:`Мэр Рейвен Брукс — персонаж, пришедший в сериал из игры Hello Neighbor 2. Озвучивает юного мэра Седрик Л. Уильямс.
+
+## Сериал
+В «The Pieces» мэр мелькает эпизодически. Во флешбэке «Crowface, Shmoeface» юный мэр (на Хэллоуин в костюме скелета) — главарь хулиганов, который держит бейсбольную биту, предлагает Теодору пройти «вступительный экзамен» и пытается ударить его. Вместе с Лесли он хочет сбросить Теодора в пропасть, но из неё вырывается фиолетовый свет.
+
+## Связь с играми
+В Hello Neighbor 2 мэр поворачивает загадочное колесо в спальне, открывая тайную комнату. В 3 сезоне он вместе с Корнвеллом мешает ремонту аттракционов, что намекает на связь с культом.`},
+c_abanante:{ru:`Директор Абанате — директор средней школы Рейвен Брукс. Озвучивает её Мэри Джейн Уэллс (в части серий Сара Секора).
+
+## Сезон 1
+Во второй серии директор приходит к Бейлсам и советует родителям Тринити держать дочь подальше от Ники и его странных теорий. Тринити со страху видит Петерсона даже в директоре. В «The Pieces» её кабинет взрывается.
+
+## Сезон 2
+Во флешбэке юная Абанате («Ведьма-кид») отказывает Теодору во вступлении в Клуб изобретателей. Во «Coin Flip» у неё рука в гипсе, она спрашивает Тринити, не дружит ли она с Ники, и уходит от вопроса о золотой монете. Тринити подозревает её в том, что она Воронолицый.`},
+c_kinander:{ru:`Отто Киндер (мистер Отто) — персонаж, пришедший в сериал из Hello Neighbor 2. Озвучивает его Стивен Т. Сигл.
+
+## Сезон 1
+В «The Pieces» Энцо рассказывает, как проник в его дом: вокруг статуи животных, Отто необычно радостен и держит в руках живую лису, а в комнатах летают вороны. Он поднимает бейсбольную биту, но Петерсон оглушает его. Позже выясняется, что Отто не погиб, а лишь потерял сознание.
+
+## Сезон 2
+Во «Coin Flip» Отто забирает тело мёртвой собаки Делроя, и Делрой его подозревает. Во сне Тринити видит тело Отто в лесу. Позже, по ранее найденным данным, Отто преследует Делроя и Тринити.`},
+c_quentin:{ru:`Квентин — взрослый персонаж из Hello Neighbor 2, ведущий собственное расследование тайн Рейвен Брукс. Озвучка актёра в источниках не указана.
+
+## Связь с игрой
+Первая серия сериала впервые вышла внутри Hello Neighbor 2 на телевизоре в офисе Квентина. По ранее найденным данным, он ездит на фургоне и считает, что Тринити слишком опасно участвовать в расследовании. Начиная с 3-й серии 2 сезона, Квентин появляется и в самом сериале.`},
+c_crowface:{ru:`Воронолицый — таинственная фигура с вороньей головой. В сериале таких фигур несколько. Озвучивает Воронолицего Тодд Хаберкорн.
+
+## Сезон 1
+В финале Тринити находит записку на кровати и понимает, что Петерсон не действовал один: вскоре за её спиной появляется существо, похожее на ворону.
+
+## Сезон 2
+В «Crowface, Shmoeface» Воронолицый появляется у парка «Золотое яблоко» и уводит Тринити с Делроем в лес, где на них нападают вороны. В классе клуба на подоконнике появляется ворона с красными глазами. Во «Coin Flip» после пожара у дома Бейлсов Воронолицый наблюдает за детьми из-за дома. Друзья гадают, кто скрывается под маской: Абанате, Муртаф, Корнвелл или Отто.
+
+В «Deal With The Devil» герои делают страшное открытие о Воронолицем. По ранее найденным данным, они связаны с золотыми монетами и «Культом вороньей удачи».`},
+c_guest:{ru:`Гость — существо, похожее на ворону, пришедшее из игры Hello Neighbor 2. Озвучивает его Тодд Хаберкорн.
+
+## Появления
+В финале 1 сезона существо, похожее на ворону, закрывает дверь в комнату Тринити. В «Dark Echoes» Гость гонится за Ники и Тринити по дому Петерсона. В Hello Neighbor 2 он, в частности, прыгает с дерева перед Квентином, как показали тизеры. В 3 сезоне есть серия «Be Our Guest».`},
+c_ravengod:{ru:`Гигантский вороний бог — персонаж, значащийся в списке героев сериала. Актёр в источниках не указан.
+
+## Что известно
+По сообщениям фанатов, в анонсе финала 3 сезона показали гигантскую ворону, названную «Ангелом спасения». Финал выходит 12 декабря 2026 года, и больше достоверных деталей пока нет.`},
+p_house:{ru:`910 Friendly Court — дом Теодора Петерсона, главное место действия 1 сезона.
+
+## Устройство
+За красной дверью подвала прячут Ники. Позже Петерсон усиливает её синим и жёлтым замками. На крыше есть окно, через которое Ники забирается внутрь. На заднем дворе Тринити видит могилу. В доме есть мишень с фотографиями, ловушки, капканы, ловушки для крыс, электрифицированные прутья, туннель к стиральной машине, комната с мёртвыми воронами и комната с мини-американскими горками.
+
+## События
+После пятой серии дом разрастается и приобретает вид «Акта 3» из игр. В шестой серии дети проникают внутрь и убегают на горках. Во «Coin Flip» дом разрушает гигантская монета в кошмаре Тринити. В «Dark Echoes» Тринити и Ники возвращаются сюда, и по дому за ними гонится Гость.`},
+p_school:{ru:`Средняя школа Рейвен Брукс — место, где собирается Клуб изобретателей.
+
+## Что здесь есть
+В классе Клуба Ники пишет на доске наказание, а друзья обсуждают расследование. Кабинет директора Абанате взрывается в «The Pieces». Под школой находятся подвал с механизмами и туннели, где живёт кот Имбир. В «Crowface, Shmoeface» в классе клуба внезапно срабатывает система пожаротушения. В «Coin Flip» Тринити приходит в себя в школьном медпункте.`},
+p_police:{ru:`Полицейский участок и тюрьма Рейвен Брукс — место, куда после 1 сезона отправляют Петерсона.
+
+## События
+В финале 1 сезона Петерсона арестовывают офицер Корнвелл и другие полицейские. В начале 2 сезона он в тюремной камере вспоминает события юности и срывается. По ранее найденным данным, позже Тринити тайком пробирается к нему в тюрьму и допрашивает его.`},
+p_park:{ru:`Парк аттракционов «Золотое яблоко» — важное место сюжета.
+
+## Сезон 2
+В «Crowface, Shmoeface» Тринити назначает здесь встречу Ники, а потом появляется Воронолицый. Во «Coin Flip» друзья снова собираются у парка и обсуждают, кто может быть Воронолицым.
+
+## Сезон 3
+В 3 сезоне парк торжественно открывается заново, но аттракционы выходят из строя, а мэр и Корнвелл мешают их починке. Финч, Иван и Тринити расследуют происходящее.`},
+p_tunnels:{ru:`Туннели под городом — подземные ходы Рейвен Брукс.
+
+## События
+В серии «Safe and Sound» (3 сезон) ребята гонятся за Петерсоном и попадают в туннели, где им кажется, что они оказались в знакомом месте. По ранее найденным данным, туннели есть и под школой, куда Воронолицый утаскивает Маритзу.`},
+p_cabin:{ru:`Дом Отто Киндера (Kinander Residence) — жилище Отто, пришедшее из Hello Neighbor 2.
+
+## Сезон 1
+В «The Pieces» Энцо пробирается сюда: вокруг статуи животных, Отто держит живую лису, а в комнатах летают вороны. После шума Отто берёт биту, но Петерсон нападает на него. В источниках отмечено, что один кадр с этим домом вырезали из серии, хотя он был в тизере.`},
+p_club:{ru:`Офис Клуба изобретателей — место, с которого начинается флешбэк 2 сезона.
+
+## Во флешбэке
+В «Crowface, Shmoeface» здесь появляются юные Теодор и Франклин Петерсон. На доске объявлений висит скриншот игры No Time to Explain, а на стене стикер из игры Tinykin: так создатели отсылают к играм tinyBuild. Здесь же юная Абанате отказывает Теодору, а мэр предлагает ему экзамен.`},
+p_fear:{ru:`Комната страха — место из финала 2 сезона.
+
+## Сюжет
+Во 2 сезоне, по ранее найденным данным, в серии «Say Goodbye» Тринити запирают в комнате страха. Точных подробностей в проверенных источниках мало.`},
+p_cemetery:{ru:`Raven Brooks Home of Eternal Rest — кладбище Рейвен Брукс.
+
+## События
+В «The Pieces» Тринити едет за Петерсоном на велосипеде и видит, как на кладбище приезжает полиция из-за сообщения о вандализме. Корнвелл осматривает кладбище и замечает свежую могилу с надгробием, украшенным вороной и знаком золотой монеты. Петерсон чуть не бьёт его лопатой, но Тринити бросает камень.`},
+p_hall:{ru:`Ратуша Рейвен Брукс — здание на центральной площади.
+
+## События
+В воспоминании Маритзы («The Pieces») двое мужчин один за другим падают с лестницы ратуши и ломают ноги. Рядом с каждым лежит золотая монета, которую подбирает Петерсон. На доске в его доме есть план ратуши.`},
+p_station:{ru:`Метеорологическая станция Рейвен Брукс — заброшенное здание, считающееся населённым призраками.
+
+## События
+Во флешбэке «Crowface, Shmoeface» юные Теодор и Франклин приходят сюда, чтобы пройти «вступительный экзамен» Клуба изобретателей. Хулиганы устраивают им засаду, Франклин падает в пропасть, из неё вырывается фиолетовый свет, ударяет молния, а Теодор остаётся один.`},
+p_bales:{ru:`Дом семьи Бейлс — дом Тринити напротив Петерсона.
+
+## События
+Отсюда Тринити следит за соседом в бинокль, здесь собирается весь клуб. Здесь мама запрещает ей общаться с Ники, а в пятой серии Бейлсы принимают Петерсона. Во «Coin Flip» дом охватывает пожар, а Бейлсы выходят из дыма. В кошмаре Тринити дом разрушает гигантская монета.`},
+p_nicky:{ru:`909 Friendly Court — дом семьи Ники, соседний с домом Петерсона.
+
+## События
+Здесь живут Ники и его родители Джей и Луэнн Рот. Во «Coin Flip» друзья приходят сюда, Ники говорит с ними из окна, потом приходит в ярость и разбивает его. Родители уводят Ники из комнаты.`},
+p_forest:{ru:`Лес Рейвен Брукс — лес рядом с городом.
+
+## События
+В «The Pieces» Тринити убегает сюда от Петерсона. В «Crowface, Shmoeface» Тринити и Делрой гонятся за Воронолицым, а потом на ребят нападают вороны. В кошмаре Тринити («Coin Flip») она просыпается в лесу, где видит тело риелтора и Отто.`},
+p_hardware:{ru:`Хозяйственный магазин — место из второй серии.
+
+## События
+Тринити следит за Петерсоном и видит, как он покупает капкан. Через окно она замечает мужчину, неподвижно лежащего на полу: на него капает масло, а из руки выпала золотая монета. В режиссёрской версии это кровь, а не масло.`},
+l_coins:{ru:`Золотые монеты «Золотое яблоко» — загадочные предметы, связанные с несчастьями.
+
+## Сезон 1
+В первой серии риелтора сбивает грузовик, и он роняет монету (в режиссёрской версии она в крови). Во второй серии монета падает у мужчины в хозяйственном магазине. В «The Pieces» рядом с мужчинами, сломавшими ноги, лежит монета, которую подбирает Петерсон. Корнвелл получает мешок монет как взятку. В финале Тринити находит записку: потеряешь монету — потеряешь жизнь.
+
+## Сезон 2
+Тринити носит свою монету с собой и показывает её директору. У Маритзы родители находят монету в сумке, а Энцо видит монету у дома Бейлсов после пожара. В кошмаре Тринити монеты превращаются в яблоки с воронами. Выясняется, что золотые монеты связаны с невезением, а Петерсон говорит, что цель Воронолицых — улучшить жизнь одним, ухудшив жизнь других.`},
+l_cult:{ru:`Культ вороньей удачи (Raven Luck Cult) — загадочная организация, о которой говорится в анонсе 3 сезона.
+
+## Что известно
+Вороны и фигуры с вороньими головами пронизывают весь сериал. Воронолицых несколько, а значит, за ними стоит организация. Поведение мэра и Корнвелла во 3 сезоне намекает, что у культа есть союзники в городе. Все детали остаются предметом фанатских теорий до финала.`},
+l_club:{ru:`Клуб изобретателей (Inventors Club), он же «Отряд спасения» — школьный клуб, вокруг которого строится сюжет.
+
+## Участники и история
+Ники и его не слишком смелые друзья, к которым присоединяется Тринити, составляют костяк клуба: Маритза, Энцо, Иван, позже Финч. Делрой не состоит в клубе. Клуб собирается в школьном классе. Во флешбэке «Crowface, Shmoeface» юные Теодор и Франклин приходят в старый офис клуба, но директору Абанате не хочется принимать Теодора.`},
+l_games:{ru:`Связь сериала с играми Hello Neighbor.
+
+## Что известно
+Первая серия впервые вышла внутри Hello Neighbor 2 на телевизоре в офисе Квентина, вторая премьерой в Secret Neighbor. Мэр, Отто, Гость, Квентин и Герда пришли в сериал из Hello Neighbor 2. Дом Петерсона в сериале принимает вид «Акта 3» из игры, а сюжет шестой серии объединяет Акты 2 и 3 и VR-игру Search and Rescue. В «Coin Flip» в зеркале кошмара Тринити мелькает героиня Secret Neighbor. После титров финала 2 сезона показали первый дневник разработки Hello Neighbor 3.`},
+ep_s1e1:{ru:`## Сюжет
+Семья Бейлс переезжает в загадочный городок Рейвен Брукс. Тринити, единственный ребёнок в семье, видит, как мальчик выбирается с крыши соседского дома. В школе она вступает в Клуб изобретателей и знакомится с Энцо, Маритзой, Иваном и Ники, тем самым мальчиком. Ники говорит, что с соседом, мистером Петерсоном, что-то не так, но остальные отмахиваются.
+
+По дороге из школы Тринити решает заглянуть к Петерсону и видит на заднем дворе могилу. Родители считают, что это могила питомца. Ночью Тринити с Ники проникает в дом, и когда Петерсон почти ловит их, им удаётся сбежать. Тринити решает проследить за Петерсоном, как только он снова уйдёт из дома.
+
+## Интересные факты
+Серия вышла 11 декабря 2022 года и впервые показана внутри Hello Neighbor 2. В режиссёрской версии убрана кровь: в сцене с риелтором, сбитым грузовиком, монета измазана кровью, а не маслом.`},
+ep_s1e2:{ru:`## Сюжет
+Тринити снится кошмар: Петерсон появляется то мясником, то клоуном, потом она оказывается в подвале рядом с горящими скелетами и могилой со своим именем. Утром Ники пугает её в школе, и она принимает за Петерсона то мистера Муртафа, то повара, то директора Абанате. Она решает бросить слежку, а вечером директор советует её родителям держаться подальше от Ники и его теорий.
+
+Но утром Тринити всё же идёт за Петерсоном в хозяйственный магазин, где он покупает капкан. В окне она видит неподвижного человека и золотую монету, упавшую из его руки. В классе клуба Тринити рассказывает об этом Ники, который наказан и пишет на доске «Мистер Петерсон не убийца». Тринити показывает фото мишени из дома Петерсона, и Ники зачёркивает слово «не».
+
+## Интересные факты
+Серия вышла 18 декабря 2022 года и впервые показана в Secret Neighbor. В ней мелькают Мясник и Клоун из Secret Neighbor. Это самая низкорейтинговая серия 1 сезона на IMDb.`},
+ep_s1e3:{ru:`## Сюжет
+Эпизод строится как четыре воспоминания.
+
+Маритза ждала врача и увидела, как двое мужчин ломают ноги на лестнице ратуши. Рядом лежала золотая монета, и её подобрал Петерсон. Тринити вспоминает, как следила за ним на велосипеде до кладбища, где Петерсон чуть не ударил лопатой офицера Корнвелла, а она бросила в него камень. Энцо пробрался в дом Отто и увидел, как Петерсон оглушил его. Ники пошёл за Петерсоном в подвал школы, там Делрой хватает его за спину, а потом взрывается кабинет директора.
+
+## Интересные факты
+Серия вышла 7 октября 2023 года, и на её премьере сначала показали две предыдущие серии. Рабочее название эпизода — «Enzo's Talk». Кот Имбир виден в каждом воспоминании.`},
+ep_s1e4:{ru:`## Сюжет
+Ребята собираются в комнате Тринити, чтобы проникнуть в дом Петерсона, который усиливает свой дом. План состоит в том, что Тринити и Ники войдут внутрь, а остальные будут держать связь по рации. Но компания разваливается: Маритза и Иван выходят из плана, Энцо уходит под предлогом отвезти сестру домой.
+
+Мистер и миссис Бейлс заходят в комнату, и Тринити вынуждена представить Ники как «Барри», а затем «Ларри». Мама Тринити разгадывает обман и выгоняет Ники. Тогда Ники сам лезет в дом Петерсона по трубе, забирает красный ключ, но Петерсон ловит его и уводит в подвал. По рации слышен его голос: что бы они ни рассказали, им никто не поверит.
+
+## Интересные факты
+Серия вышла 14 октября 2023 года. Первоначально она называлась «Is It Kidnapping, If The Kid Isn't Napping?». Сюжет серии — вариация «Акта 1» из игры.`},
+ep_s1e5:{ru:`## Сюжет
+Ники пропал. Тринити звонит в полицию, а Энцо возвращается в её дом. Офицер Корнвелл входит в дом 910 и выходит с мешком золотых монет: его подкупил Петерсон. Петерсон по рации предупреждает детей, что они кончат как их друг.
+
+Проходят недели. Дом Петерсона разросся. Однажды Петерсон приходит к Бейлсам с печеньем в форме очков, как у Ники. Тринити спрашивает, зачем он фотографировал её семью, и Петерсон отвечает, что снимал счастливые семьи, потому что скучает по своей. Он говорит, что расширяет дом, чтобы поймать «крысу». Тем временем Энцо проникает в его дом, слышит плач Ники, находит красный ключ и убегает. Тринити придумывает план спасения.
+
+## Интересные факты
+Серия вышла 21 октября 2023 года и имеет самый высокий рейтинг 1 сезона (9,6 на IMDb). Рабочие названия: «Nicky Gone», «Barry Gone», «Larry Gone», «Cookie Time» и «No More Larry».`},
+ep_s1e6:{ru:`## Сюжет
+Тринити, Энцо, Маритза и Иван собираются у дома 910. У Тринити красный ключ, который украл Энцо. Но Петерсон усилил дверь подвала новыми замками и ловит ребят. В подвале они находят Ники в странной маске, глаза у него теперь карие. Ники выводит всех через туннель, в одной из комнат видны мёртвые вороны.
+
+Дальше друзья проходят ловушки: Иван получает удар током, Маритза попадает в капкан. Тринити и Ники прячутся в шкафу, и Иван кричит, чтобы отвлечь Петерсона. Дети спасаются на мини-американских горках и падают во двор. Петерсон преследует Тринити через улицу, пока его не окружает полиция. Его арестовывают, но он продолжает бормотать «Где он?».
+
+В конце Тринити находит записку и монету, а за её спиной появляется существо, похожее на ворону.
+
+## Интересные факты
+Серия вышла 28 октября 2023 года и самая длинная в 1 сезоне (14:38). Рабочее название — «910 Friendly Court, Raven Brooks». После серии показали трейлер патча для Hello Neighbor 2.`},
+ep_s2e1:{ru:`## Сюжет
+Серия начинается с флешбэка: Франклин и Теодор приходят в офис Клуба изобретателей, где мэр, юные Герда, Лесли и Абанате. Абанате отказывает Теодору, но мэр предлагает ему «экзамен». Ночью на метеостанции хулиганы устраивают им засаду, Франклин падает в пропасть, из неё вырывается фиолетовый свет, а Теодор остаётся один. Теодор вспоминает это в тюремной камере и срывается.
+
+Затем Тринити зовёт Ники к парку «Золотое яблоко» и берёт с собой Делроя. Ники и Делрой ссорятся из-за взрыва в школьном подвале, но появляется Воронолицый, и все гонятся за ним в лес, где вороны нападают на ребят. В классе клуба Тринити делится с остальными и случайно съедает сладкое печенье, а потом у неё случается диабетический приступ. На подоконнике появляется ворона с красными глазами, и в школе срабатывает система пожаротушения.
+
+## Интересные факты
+Серия вышла 10 октября 2024 года вместе со второй. В школьном дворе можно заметить игрушечного паука из игры Kill It With Fire.`},
+ep_s2e2:{ru:`## Сюжет
+Тринити снится кошмар в лесу: за ней гонится гигантская золотая монета, Имбир превращается в человекоподобное существо, а в зеркале Петерсон затаскивает её в отражение. Она просыпается в школьном медпункте. Мама говорит, что был приступ и галлюцинации, а папа винит сахар. Тринити показывает монету директору Абанате, но та уходит от вопроса.
+
+Друзья встречаются у парка «Золотое яблоко». Маритза говорит, что после обморока Тринити в городе нападают на семьи бродячие звери, а родителей наказывает Корнвелл. Тринити, Иван, Энцо и Делрой пытаются угадать, кто Воронолицый. Они идут к Ники, но тот ведёт себя странно, кричит, что все умрут, и разбивает окно. В этот момент горит дом Бейлсов, а Воронолицый наблюдает со стороны.
+
+## Интересные факты
+В кошмаре Тринити видна героиня из Secret Neighbor, а сцена с Имбиром отсылает к фильму «Чужой».`}
+};
+
+const epText=e=>lang==='ua'?e[3]:lang==='en'?e[4]:e[2];
+let plotS=0;
+function addImg(box,id,photo){
+ const im=new Image();im.alt='';
+ if(photo){if(String(photo).startsWith('data:image/')){im.src=photo;box.append(im)}return}
+ const ex=['jpg','png','webp','jpeg'];let i=0;
+ im.onerror=()=>{if(++i<ex.length)im.src='img/'+id+'.'+ex[i];else im.remove()};
+ im.src='img/'+id+'.'+ex[0];box.append(im);
+}
+const okCol=c=>/^#[0-9a-f]{3,8}$/i.test(c||'')?c:'#3a2c33';
+function av(a,sz=52){const b=h('span',{class:'av',style:'width:'+sz+'px;height:'+sz+'px;font-size:'+Math.round(sz*.5)+'px;background:'+okCol(a.col)},a.ico||catIco(a.cat)||'📄');addImg(b,a.id,a.photo);return b}
+function portrait(a){const b=h('div',{class:'portrait',style:'background:'+okCol(a.col)},a.ico||'📄');addImg(b,a.id,a.photo);return b}
+function banner(a){const b=h('div',{class:'banner'},a.ico||catIco(a.cat)||'📄');addImg(b,a.id,a.photo);return b}
+function factBox(){
+ const p=h('p',{});let i=Math.floor(Math.random()*FACTS.length);
+ const set=()=>{p.textContent=L(FACTS[i])};set();
+ return h('div',{class:'fact'},h('div',{},h('b',{},'💡 '+t('fact')),p),
+  h('div',{class:'row',style:'margin:0'},h('button',{class:'btn ghost',onclick:()=>{i=(i+1)%FACTS.length;set()}},t('nextFact')),
+  h('button',{class:'btn',onclick:()=>{const a=allArticles();go({v:'article',id:a[Math.floor(Math.random()*a.length)].id})}},t('random'))));
+}
+function vFun(v){
+ v.append(h('h2',{},t('fun')),h('p',{class:'sub'},t('funSub')),factBox(),h('h3',{style:'margin:30px 0 8px'},t('quizT')));
+ const box=h('div',{style:'max-width:640px'});v.append(box);let i=0,sc=0;
+ const show=()=>{box.replaceChildren();
+  if(i>=QUIZ.length){box.append(h('div',{class:'msg'},t('score')+': '+sc+'/'+QUIZ.length),h('button',{class:'btn',onclick:()=>{i=0;sc=0;show()}},t('again')));return}
+  const q=QUIZ[i];box.append(h('p',{style:'font-size:15px;font-weight:600'},(i+1)+'/'+QUIZ.length+'. '+L(q.q)));
+  q.o.forEach((o,k)=>{const b=h('button',{class:'opt',onclick:()=>{
+   box.querySelectorAll('.opt').forEach((x,j)=>{x.disabled=true;if(j===q.a)x.classList.add('good')});
+   if(k===q.a)sc++;else b.classList.add('bad');
+   box.append(h('button',{class:'btn',style:'margin-top:14px',onclick:()=>{i++;show()}},t('next')))}},typeof o==='string'?o:L(o));box.append(b)});
+ };show();
+}
+function vPlot(v){
+ if(route.s!==undefined)plotS=route.s;
+ const sn=PLOT[plotS],x=PX[plotS];
+ const main=h('div',{},banner({id:'season'+(plotS+1),ico:'🎞️'}),
+  h('article',{class:'article',style:'max-width:none'},h('p',{},L(sn))),
+  h('h3',{style:'margin:24px 0 6px'},t('events')),h('ul',{class:'ev'},L(x.ev).map(e=>h('li',{},e))),
+  h('h3',{style:'margin:24px 0 12px'},t('epsList')));
+ const now=new Date();
+ sn.eps.forEach((e,i)=>{
+  const soon=i===sn.eps.length-1&&plotS===2&&now<FINALE,tx=epText(e);
+  main.append(h('a',{class:'ep card-link',href:routeHref({v:'article',id:'ep_s'+(plotS+1)+'e'+(i+1)}),onclick:ev=>{ev.preventDefault();go({v:'article',id:'ep_s'+(plotS+1)+'e'+(i+1)})}},h('div',{class:'n'},String(i+1)),h('div',{},h('h3',{},e[0]==='Серия 5'?t('epNo')+' 5':e[0]),
+   h('small',{},[e[1],soon?t('soon'):''].filter(Boolean).join(' · ')),tx?h('p',{},tx):'')));
+ });
+ v.append(h('h2',{},t('plot')),h('p',{class:'sub'},t('plotSub')+' '+t('spoil')),
+  h('div',{class:'tabs'},PLOT.map((_,i)=>h('button',{class:i===plotS?'on':'',onclick:()=>go({v:'plot',s:i})},t('season')+' '+(i+1)))),
+  h('div',{class:'wikiwrap'},main,infobox([['season',plotS+1],['aired',x.aired],['epCount',sn.eps.length],['created','Man of Action'],['studio','tinyBuild Games'],['theme','“Raven Brooks” — Random Encounters']])));
+}
+
+/* ================= СОБЫТИЯ ================= */
+document.getElementById('lang').onclick=()=>{
+ lang=LANGS[(LANGS.indexOf(lang)+1)%3];
+ try{localStorage.setItem('rb_lang',lang)}catch(e){}
+ render();
+};
+document.getElementById('search').addEventListener('input',e=>{
+ const q=e.target.value.trim();
+ if(q)go({v:'search',q});else go({v:'home'});
+});
+if(fbOn())refreshPub();
+visitInit();
+render();renderAuthBar();
+</script>
+</body>
+</html>

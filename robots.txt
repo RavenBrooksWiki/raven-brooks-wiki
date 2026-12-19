@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Disallow: /*?page=mod
+Disallow: /*?page=submit
+
+Sitemap: https://raven-brooks-wiki.pages.dev/sitemap.xml
